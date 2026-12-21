@@ -3,154 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Spanish for Kids | Phoenix's World</title>
-<meta name="description" content="Spanish for Kids — free and ad-free at Phoenix's World. spanish for kids, learn spanish kids">
-<meta name="theme-color" content="#ffe4f4">
+<title>Spanish for Kids: Learn Words in a Room | Phoenix&#x27;s World</title>
+<meta name="description" content="Free Spanish game for kids. Tap things in a cozy room to learn words like gato, mesa and libro, then play find-the-word rounds. Ages 4 to 8.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffe8c9">
 <link rel="canonical" href="https://phoenixsworld.com/spanish-for-kids/">
+<link rel="icon" href="/images/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phoenix's World">
+<meta property="og:title" content="Spanish for Kids: Learn Words in a Room | Phoenix&#x27;s World">
+<meta property="og:description" content="Free Spanish game for kids. Tap things in a cozy room to learn words like gato, mesa and libro, then play find-the-word rounds. Ages 4 to 8.">
+<meta property="og:url" content="https://phoenixsworld.com/spanish-for-kids/">
+<meta property="og:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spanish for Kids: Learn Words in a Room | Phoenix&#x27;s World">
+<meta name="twitter:description" content="Free Spanish game for kids. Tap things in a cozy room to learn words like gato, mesa and libro, then play find-the-word rounds. Ages 4 to 8.">
+<meta name="twitter:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/learn/learn.css">
 <link rel="stylesheet" href="/phoenix.css">
-<style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;padding:0}
-body{font:18px/1.6 "Trebuchet MS",Verdana,system-ui,sans-serif;color:#33234a;
-  background:linear-gradient(180deg,#ffe4f4,#f0e6ff 40%,#e2f1ff 72%,#e4fbf1);min-height:100vh}
-.wrap{max-width:min(94vw,700px);margin:0 auto;padding:18px 10px 40px}
-.crumb{font-size:15px;font-weight:800;margin:6px 0 10px}
-.crumb a{color:#7a3ddb}
-h1{font-size:32px;line-height:1.12;margin:6px 0 6px;color:#33234a}
-h1 span{font-size:40px;display:block}
-.intro{font-weight:700;color:#4b3a66;margin:0 0 16px}
-.lesson{border:5px solid #33234a;border-radius:24px;background:#fff;padding:16px;margin:0 0 14px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.lesson h2{margin:0 0 6px;font-size:20px}
-.lesson p{margin:0;font-weight:700;color:#4b3a66}
-.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:4px 12px;
-  border:3px solid #33234a;margin-bottom:8px}
-.t0{background:#ffd0e8}.t1{background:#d3ecff}.t2{background:#e9d8ff}
-.play{border:5px solid #33234a;border-radius:24px;background:#fff;padding:14px;margin:0 0 18px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.play h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.play svg{width:100%;height:auto;display:block;background:#fdf7ff;border-radius:16px;cursor:pointer}
-.play p{text-align:center;font-weight:800;color:#6b5a86;margin:8px 0 0}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
-.more a{display:block;text-decoration:none;border:4px solid #33234a;border-radius:18px;padding:12px 8px;
-  text-align:center;font-weight:800;font-size:15px;color:#33234a;background:#fff0c2}
-footer{text-align:center;color:#6b5a86;font-size:14px;padding:10px 0 30px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-
-.topband{background:linear-gradient(90deg,#ff5fa2,#ffa63d,#ffd84d,#5ed17a,#4fc3f7,#a45cff,#ff5fa2);
-  background-size:400% 100%;animation:slide 18s linear infinite;border-bottom:6px solid #2b1b45;
-  padding:14px 12px;text-align:center}
-@keyframes slide{to{background-position:400% 0}}
-.topband a{color:#fff;text-decoration:none;font-weight:800;font-size:16px;
-  text-shadow:0 3px 0 rgba(43,27,69,.5)}
-.bgshapes{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.bgshapes i{position:absolute;display:block;opacity:.14;animation:tumble linear infinite}
-@keyframes tumble{0%{transform:translateY(12vh) rotate(0)}50%{transform:translateY(-10vh) rotate(180deg)}
-  100%{transform:translateY(12vh) rotate(360deg)}}
-.wrap{position:relative;z-index:1}
-.pal{border:6px solid #2b1b45;border-radius:26px;background:#fff;padding:14px;margin:0 0 16px;
-  box-shadow:0 9px 0 rgba(43,27,69,.16)}
-.pal h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.pal svg{width:100%;height:auto;display:block;border-radius:18px;touch-action:none;cursor:pointer}
-.pal p{text-align:center;font-weight:800;color:#6b5a86;margin:9px 0 0}
-.more a{box-shadow:0 5px 0 rgba(43,27,69,.2)}
-</style>
+<style>:root{--a:#e8442a;--b:#ffd84d;--bg1:#ffe8c9;--bg2:#ffe0e8;--scene:#fff1d0;--soft:#fff8fc}</style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-592Q0DZ5X9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-592Q0DZ5X9');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Spanish for Kids: Find the Word", "description": "Free Spanish game for kids. Tap things in a cozy room to learn words like gato, mesa and libro, then play find-the-word rounds. Ages 4 to 8.", "url": "https://phoenixsworld.com/spanish-for-kids/", "inLanguage": "en-US", "educationalLevel": "Preschool and Early Elementary", "learningResourceType": ["game", "interactive resource"], "isAccessibleForFree": true, "teaches": "Beginning Spanish vocabulary for everyday household objects", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 4, "suggestedMaxAge": 8}, "publisher": {"@type": "Organization", "name": "Phoenix's World", "url": "https://phoenixsworld.com/"}, "image": "https://phoenixsworld.com/images/fun-games-for-toddlers.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phoenix's World", "item": "https://phoenixsworld.com/"}, {"@type": "ListItem", "position": 2, "name": "Spanish for Kids", "item": "https://phoenixsworld.com/spanish-for-kids/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are el and la?", "acceptedAnswer": {"@type": "Answer", "text": "Spanish nouns have a gender. El goes with many masculine words and la with many feminine ones, but they both mean the. They are learned together with each word."}}, {"@type": "Question", "name": "How do I say the words?", "acceptedAnswer": {"@type": "Answer", "text": "Each word shows a simple sound guide, such as MEH-sah for mesa, after you tap it. Capital letters show the part to stress."}}, {"@type": "Question", "name": "Does the game speak the words aloud?", "acceptedAnswer": {"@type": "Answer", "text": "No. The game does not use a computer voice. Say the words aloud yourselves or listen to a Spanish speaker, a song or a book."}}, {"@type": "Question", "name": "Is this enough to learn Spanish?", "acceptedAnswer": {"@type": "Answer", "text": "It is a fun start with eight everyday words. Learning a language takes lots of listening and speaking, so add songs, stories and real conversations."}}, {"@type": "Question", "name": "How do the levels work?", "acceptedAnswer": {"@type": "Answer", "text": "The first level has four words and shows English hints. The second has six words. The third has all eight and asks in Spanish: where is the table?"}}]}</script>
 </head>
-<body>
-<div class="bgshapes" id="bgshapes" aria-hidden="true"></div>
-<div class="topband"><a href="/">👑 Back to Phoenix's World</a></div>
-<div class="wrap">
-  <p class="crumb"><a href="/">👑 Phoenix's World</a> › Spanish for Kids</p>
-  <h1><span>🇪🇸</span>Spanish for Kids</h1>
-  <p class="intro">Knowing another language means you can make friends almost anywhere.</p>
-
-  <div class="lesson"><span class="tag t0">Little kid</span><h2>Spanish for Kids</h2><p><b>Hola</b> means hello. Say it: OH-lah!</p></div>
-  <div class="lesson"><span class="tag t1">Big kid</span><h2>Spanish for Kids</h2><p><b>Gracias</b> = thank you. <b>Amigo</b> = friend. <b>Gato</b> = cat!</p></div>
-  <div class="lesson"><span class="tag t2">Super big kid</span><h2>Spanish for Kids</h2><p>Count: uno, dos, tres, cuatro, cinco. Colors: rojo (red), azul (blue), verde (green).</p></div>
-  
-
-  <div class="pal">
-    <h2>🎨 Colour it in!</h2>
-    <svg id="colorin" viewBox="0 0 400 230" aria-label="Tap a colour then tap a shape"></svg>
-    <p id="colorTip">Tap a colour at the bottom, then tap a shape!</p>
-  </div>
-
-  <div class="play">
-    <h2>⭐ Your turn!</h2>
-    <svg id="tap" viewBox="0 0 400 200" aria-label="Tap the stars"></svg>
-    <p id="tapTip">Tap stars and count in Spanish: uno, dos, tres…</p>
-  </div>
-
-  <h2 style="text-align:center;color:#5a3d86;font-size:22px;margin:18px 0 8px">More to explore</h2>
-  <div class="more"><a href="/counting-for-toddlers/">Counting For Toddlers</a><a href="/simple-addition-for-kids/">Simple Addition For Kids</a><a href="/learn-colors-for-kids/">Learn Colors For Kids</a><a href="/alphabet-for-kids/">Alphabet For Kids</a></div>
-
-  <div id="phoenix"></div>
-</div>
-<footer>Made by a dad and his daughter. No ads, no sign-ups, nothing collected.</footer>
-
+<body data-pw="page">
+<header class="lt"><a class="home" href="/"><b aria-hidden="true">&#128081;</b> Phoenix's World</a><div class="tools"><span class="tot"><span aria-hidden="true">&#11088;</span> <b id="lgStars">0</b></span><button class="lg-mute" id="lgMute" type="button" aria-label="Sound"></button></div></header>
+<main class="lg-wrap">
+<h1>Spanish for Kids: Find the Word</h1>
+<p class="lead">Tap things in the room to meet their Spanish names. Then find the one the game asks for.</p>
+<section class="lg-game" aria-label="Spanish room vocabulary game">
+<div class="lg-bar"><div class="lg-lv" id="lgLv" role="group" aria-label="Level"></div><div class="lg-pips" id="lgPips"></div></div>
+<div class="lg-stage" id="lgStage"><noscript><p style="padding:20px">This game needs JavaScript turned on.</p></noscript></div>
+<p class="lg-msg" id="lgMsg" role="status" aria-live="polite"></p>
+</section>
+<section class="lg-sec">
+<h2>Fun Spanish facts</h2>
+<ul class="lg-facts"><li>Spanish is spoken by more than 500 million people. It is the official language in about 20 countries.</li><li>Many Spanish nouns are either <b>el</b> (masculine) or <b>la</b> (feminine). <i>El gato</i> is the cat and <i>la mesa</i> is the table.</li><li>Spanish words are said the way they are spelled. Once you learn the sounds of the letters, reading aloud gets easier.</li><li>The letter <b>h</b> is silent in Spanish, so <i>hola</i> (hello) sounds like &ldquo;OH-lah.&rdquo;</li><li>The double <b>ll</b> in <i>silla</i> makes a sound like the &ldquo;y&rdquo; in yes in many places.</li><li>Many English words come from Spanish, such as patio, taco, canyon and tornado.</li></ul>
+</section>
+<section class="lg-sec">
+<h2>How to play this at home</h2>
+<p>You do not need to speak Spanish to explore it with your child. Learn together.</p><ol><li><b>Label the house.</b> Write the Spanish name for a few things on sticky notes, like <i>puerta</i>, <i>mesa</i> and <i>silla</i>, and put them on the real objects.</li><li><b>Word of the day.</b> Pick one new word each morning and try to use it at breakfast, in the car and at bedtime.</li><li><b>Simon says.</b> Play &ldquo;Simon dice&rdquo; with simple words: <i>toca la puerta</i> (touch the door), <i>toca la mesa</i> (touch the table).</li><li><b>Count and sing.</b> Learn to count to ten, <i>uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez</i>, and sing it while you walk.</li></ol><p>Short, happy practice every day works better than one long session. Listening to Spanish songs and stories adds to it.</p>
+</section>
+<section class="lg-sec">
+<h2>Questions grown-ups ask</h2>
+<h3>What are el and la?</h3><p>Spanish nouns have a gender. El goes with many masculine words and la with many feminine ones, but they both mean the. They are learned together with each word.</p><h3>How do I say the words?</h3><p>Each word shows a simple sound guide, such as MEH-sah for mesa, after you tap it. Capital letters show the part to stress.</p><h3>Does the game speak the words aloud?</h3><p>No. The game does not use a computer voice. Say the words aloud yourselves or listen to a Spanish speaker, a song or a book.</p><h3>Is this enough to learn Spanish?</h3><p>It is a fun start with eight everyday words. Learning a language takes lots of listening and speaking, so add songs, stories and real conversations.</p><h3>How do the levels work?</h3><p>The first level has four words and shows English hints. The second has six words. The third has all eight and asks in Spanish: where is the table?</p>
+</section>
+<section class="lg-sec">
+<h2>More to explore</h2>
+<ul class="lg-links"><li><a href="/alphabet-for-kids/"><span aria-hidden="true">🔤</span> Alphabet</a></li><li><a href="/letter-sounds-phonics/"><span aria-hidden="true">🗣️</span> Letter Sounds</a></li><li><a href="/counting-for-toddlers/"><span aria-hidden="true">🔢</span> Counting</a></li><li><a href="/kindergarten-readiness/"><span aria-hidden="true">🎒</span> Kindergarten Ready</a></li><li><a class="w" href="/phoenix-dollhouse/"><span aria-hidden="true">🏠</span> Phoenix's Dollhouse (3D)</a></li><li><a class="w" href="/phoenix-goes-to-park/"><span aria-hidden="true">🛝</span> Phoenix Goes to the Park (3D)</a></li><li><a class="vr" href="/phoenix-vr-world/"><span aria-hidden="true">🥽</span> Visit Phoenix's VR World</a></li></ul>
+</section>
+</main>
+<footer class="lg-foot">Free, no ads, no sign-ups. <a href="/">Back to Phoenix's World</a></footer>
+<div id="phoenix"></div>
+<script src="/learn/learn.js"></script>
 <script>
 (function(){
-  var NS='http://www.w3.org/2000/svg',D=document;
-  function el(t,a,p){var e=D.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
-  function rnd(a,b){return a+Math.random()*(b-a);}
-  function say(t){if(window.PWspeak)window.PWspeak(t);}
-
-  /* tumbling background */
-  (function(){var b=D.getElementById('bgshapes'),
-    C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'];
-   for(var i=0;i<10;i++){var s=D.createElement('i'),z=rnd(60,180);
-    s.style.left=rnd(-5,95)+'vw';s.style.top=rnd(-5,95)+'vh';
-    s.style.width=s.style.height=z+'px';s.style.background=C[i%C.length];
-    s.style.borderRadius=i%3===0?'50%':(i%3===1?'24%':'60% 40% 55% 45% / 45% 55% 45% 55%');
-    s.style.animationDuration=rnd(16,38)+'s';s.style.animationDelay=(-rnd(0,18))+'s';b.appendChild(s);}})();
-
-  /* tap-the-stars counter */
-  (function(){
-    var svg=D.getElementById('tap'),tip=D.getElementById('tapTip'),n=0,total=6;
-    el('rect',{x:0,y:0,width:400,height:200,fill:'#fdf7ff'},svg);
-    for(var i=0;i<total;i++){
-      var x=46+i*62,y=100+(i%2?-28:28);
-      var g=el('g',{transform:'translate('+x+','+y+')',style:'cursor:pointer'},svg);
-      el('path',{d:'M0 -26 L7 -8 L26 -7 L11 4 L16 23 L0 12 L-16 23 L-11 4 L-26 -7 L-7 -8 Z',
-        fill:'#ffd84d',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round'},g);
-      (function(g){g.addEventListener('click',function(){
-        if(g.dataset.done)return;g.dataset.done=1;
-        g.style.transition='opacity .3s,transform .3s';g.style.opacity=.3;n++;
-        tip.textContent=n===total?'You got all '+total+'! Say it out loud: '+total+'. ⭐':'You tapped '+n+'…';
-        if(n===total)say('You tapped all <b>'+total+'</b>! Brilliant counting.');});})(g);
-    }
-  })();
-
-  /* colour-in: tap a shape to fill it */
-  (function(){
-    var svg=D.getElementById('colorin'),tip=D.getElementById('colorTip'),
-        C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'],cur=C[0],done=0;
-    el('rect',{x:0,y:0,width:400,height:230,fill:'#fff'},svg);
-    var parts=[
-      {d:'M200 40 l40 74 h-80z'},{d:'M120 130 h70 v70 h-70z'},
-      {d:'M290 165 m-38 0 a38 38 0 1 0 76 0 a38 38 0 1 0 -76 0'},
-      {d:'M40 120 q38 -34 74 0 q-38 40 -74 0z'}
-    ];
-    parts.forEach(function(p){
-      var s=el('path',{d:p.d,fill:'#fff',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round',
-        style:'cursor:pointer'},svg);
-      s.addEventListener('click',function(){
-        if(s.getAttribute('fill')==='#fff')done++;
-        s.setAttribute('fill',cur);
-        tip.textContent=done>=parts.length?'All coloured in! 🎨 Tap a colour and go again.':'Shapes coloured: '+done;
-      });
-    });
-    C.forEach(function(c,i){
-      var b=el('circle',{cx:36+i*62,cy:212,r:15,fill:c,stroke:'#2b1b45','stroke-width':4,
-        style:'cursor:pointer'},svg);
-      b.addEventListener('click',function(){cur=c;});
-    });
-  })();
+var G=0;
+var W={gato:['el gato','cat','GAH-toh'],pelota:['la pelota','ball','peh-LOH-tah'],mesa:['la mesa','table','MEH-sah'],libro:['el libro','book','LEE-broh'],silla:['la silla','chair','SEE-yah'],ventana:['la ventana','window','behn-TAH-nah'],puerta:['la puerta','door','PWEHR-tah'],lampara:['la l\u00e1mpara','lamp','LAHM-pah-rah']};
+var POOL=[['gato','pelota','mesa','libro'],['gato','pelota','mesa','libro','silla','ventana'],Object.keys(W)];
+function start(lv,st){var my=++G,svg=L.mk('svg',{viewBox:'0 0 600 400','class':'lg-svg','aria-label':'Living room with Spanish words'},st);
+ L.defs(svg,L.lin('sWl','#fff1d0','#ffd9a8')+L.lin('sFl','#d9a468','#b87c40')+L.lin('sDr','#b97a3c','#8a5222')+L.lin('sSh','#ffe27a','#ffb02e')+L.lin('sRg','#ff9ec4','#ff6fa8')+L.rad('sBa','#7fd4ff','#1e72d8')+L.lin('sTb','#d9a05a','#a8703a'));
+ L.mk('g',{},svg,'<rect width="600" height="290" fill="url(#sWl)"/><rect y="290" width="600" height="110" fill="url(#sFl)"/><rect y="286" width="600" height="8" fill="#8a5a2b" opacity=".6"/><path d="M0 330 H600 M0 370 H600" stroke="#8a5a2b" stroke-width="2" opacity=".35"/><ellipse cx="300" cy="352" rx="210" ry="30" fill="url(#sRg)" opacity=".75"/>');
+ var O={};
+ function obj(k,x,y,w,h,art){var g=L.mk('g',{transform:'translate('+x+','+y+')'},svg),inn=L.mk('g',{'class':'lg-it'},g,art);L.mk('rect',{x:-w/2,y:-h/2,width:w,height:h,fill:'transparent'},g);g.setAttribute('data-k',k);O[k]=g;return g;}
+ obj('ventana',105,115,118,118,'<rect x="-52" y="-52" width="104" height="104" rx="8" fill="#bfe8ff" stroke="#8a5a2b" stroke-width="7"/><path d="M0 -52 V52 M-52 0 H52" stroke="#8a5a2b" stroke-width="6"/><circle cx="-26" cy="-26" r="10" fill="#fff6a8"/><path d="M-58 -58 Q-34 0 -58 58 H-40 Q-22 0 -40 -58Z M58 -58 Q34 0 58 58 H40 Q22 0 40 -58Z" fill="#ff8ac0" opacity=".9"/>');
+ obj('puerta',520,200,104,176,'<rect x="-44" y="-84" width="88" height="170" rx="8" fill="url(#sDr)" stroke="#5a3412" stroke-width="5"/><rect x="-30" y="-70" width="60" height="62" rx="5" fill="none" stroke="#5a3412" stroke-width="3" opacity=".7"/><rect x="-30" y="2" width="60" height="70" rx="5" fill="none" stroke="#5a3412" stroke-width="3" opacity=".7"/><circle cx="28" cy="4" r="7" fill="#ffd84d" stroke="#a87400" stroke-width="2"/>');
+ obj('lampara',250,205,80,150,'<path d="M-30 -48 L30 -48 L42 -4 L-42 -4Z" fill="url(#sSh)" stroke="#a87400" stroke-width="4" stroke-linejoin="round"/><path d="M0 -4 V56" stroke="#6b4a2b" stroke-width="7"/><ellipse cy="64" rx="30" ry="9" fill="#6b4a2b"/><ellipse cx="-14" cy="-30" rx="6" ry="12" fill="#fff" opacity=".4"/>');
+ obj('mesa',330,305,180,100,'<rect x="-84" y="-22" width="168" height="18" rx="6" fill="url(#sTb)" stroke="#6b4a2b" stroke-width="4"/><rect x="-70" y="-4" width="12" height="54" fill="#a8703a" stroke="#6b4a2b" stroke-width="3"/><rect x="58" y="-4" width="12" height="54" fill="#a8703a" stroke="#6b4a2b" stroke-width="3"/><ellipse cx="-30" cy="-30" rx="16" ry="6" fill="#fff" opacity=".4"/>');
+ obj('silla',440,320,84,110,'<path d="M-26 -46 V10 H26 V-46" fill="#ffd0e4" stroke="#6b4a2b" stroke-width="5" stroke-linejoin="round"/><rect x="-32" y="8" width="64" height="14" rx="5" fill="#ff9ec4" stroke="#6b4a2b" stroke-width="4"/><path d="M-26 22 V50 M26 22 V50" stroke="#6b4a2b" stroke-width="7" stroke-linecap="round"/>');
+ obj('libro',175,350,110,80,'<rect x="-40" y="-18" width="80" height="40" rx="4" fill="#3a82e0" stroke="#1a3a80" stroke-width="3"/><rect x="-34" y="-12" width="70" height="30" fill="#fff" stroke="#c9c9d8" stroke-width="2"/><path d="M-34 -2 H36 M-34 8 H36" stroke="#b9c6e8" stroke-width="2"/><rect x="-40" y="-18" width="10" height="40" fill="#2a63c0"/>');
+ obj('pelota',65,350,96,96,'<circle r="34" fill="url(#sBa)" stroke="#1a3a80" stroke-width="3"/><path d="M-34 -4 Q0 -22 34 -4 M-30 14 Q0 -2 30 14" stroke="#fff" stroke-width="6" fill="none" opacity=".85"/><ellipse cx="-12" cy="-16" rx="9" ry="5" fill="#fff" opacity=".6"/>');
+ obj('gato',560,345,100,110,L.cat({s:.55,y:-10,c1:'#ffd0a0',c2:'#f0944a'}));
+ var chip=L.mk('g',{},svg,'<rect x="150" y="8" width="300" height="46" rx="12" fill="#fff" stroke="#2a1f4d" stroke-width="4"/>'),tx=L.mk('text',{x:300,y:40,'text-anchor':'middle','font-family':'Fredoka,sans-serif','font-weight':600,'font-size':26,fill:'#2a1f4d'},svg,'Tap things in the room!');
+ var keys=POOL[lv],list=L.shuffle(keys).slice(0,5),r=0;while(list.length<5){var x=L.pick(keys);if(x!==list[list.length-1])list.push(x);}var _u=0,asked=true,busy=false,tries=0;
+ function show(k){var w=W[k];tx.textContent=w[0]+'  ('+w[1]+')';O[k].firstChild.style.transform='scale(1.12)';setTimeout(function(){O[k].firstChild.style.transform='';},500);}
+ function ask(){if(my!==G)return;busy=false;tries=0;var k=list[r];L.pips(r,5);L.say(lv===2?'\u00bfD\u00f3nde est\u00e1 '+W[k][0]+'?':'Tap '+W[k][0]+(lv===0?' ('+W[k][1]+')':'')+'!');tx.textContent=lv===2?'\u00bfD\u00f3nde est\u00e1 '+W[k][0]+'?':'Find '+W[k][0];}
+ Object.keys(O).forEach(function(k){L.btn(O[k],function(){if(busy)return;var t=list[r];L.snd('tap',.4);
+  if(k===t){busy=true;L.good(W[k][0]+' = '+W[k][1]+'. Say it: '+W[k][2]+'. \u00a1Muy bien!');show(k);L.pips(r+1,5);setTimeout(function(){if(my!==G)return;r++;if(r>=5)L.win('You found five Spanish words. \u00a1Muy bien!');else ask();},2300);}
+  else{tries++;show(k);if(!keys.length)return;L.oops('Almost! That is '+W[k][0]+' ('+W[k][1]+'). Find '+W[t][0]+(tries>1||lv<2?' ('+W[t][1]+')':'')+'.');}},W[k][1]);});
+ ask();}
+L.init({slug:'spanish-for-kids',rounds:5,levels:['4 words','6 words','8 words'],start:start});
 })();
+
 </script>
 <script src="/phoenix.js"></script>
 </body>

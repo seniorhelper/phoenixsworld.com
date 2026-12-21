@@ -3,25 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>Phoenix’s Space Adventure — a real-sky 3D space world for kids</title>
-<meta name="description" content="Fly Phoenix’s spaceship through a real night sky: the actual brightest stars, real constellations, the Milky Way, animated nebulae, every planet to visit, a black hole to study and jump through, an asteroid field to dodge, an alien to meet, and a full cockpit of gauges and switches. Then pull the emergency exit and parachute down to Moon Base Sparkle: walk on the Moon, float in the zero-gravity room, find the Big Dipper, play space memory and take the planet quiz. Free, ad-free, nothing collected.">
+<title>Space Adventure: A Real-Sky 3D Space World for Kids</title>
+<meta name="description" content="Fly a spaceship through a real night sky with true stars, planets, nebulae and a black hole, then walk on the Moon. Free 3D space play for kids.">
 <meta name="theme-color" content="#0a0818">
 <link rel="canonical" href="https://phoenixsworld.com/space-adventure/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Phoenix's World">
-<meta property="og:title" content="Phoenix’s Space Adventure — 3D space for kids">
-<meta property="og:description" content="Real stars, real constellations, planets, nebulae, a black hole portal and a cockpit full of switches. Free and ad-free.">
+<meta property="og:title" content="Space Adventure: A Real-Sky 3D Space World for Kids">
+<meta property="og:description" content="A real night sky, planets, nebulae, a black hole and a spaceship cockpit. Free 3D space play for kids.">
 <meta property="og:url" content="https://phoenixsworld.com/space-adventure/">
-<meta property="og:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.png">
+<meta property="og:image" content="https://phoenixsworld.com/images/og/space-adventure.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Screenshot of Space Adventure in Phoenix&#x27;s World">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Space Adventure: A Real-Sky 3D Space World for Kids"><meta name="twitter:description" content="A real night sky, planets, nebulae, a black hole and a spaceship cockpit. Free 3D space play for kids."><meta name="twitter:image" content="https://phoenixsworld.com/images/og/space-adventure.jpg">
 <meta name="robots" content="index, follow, max-image-preview:large"><meta name="rating" content="general">
-<link rel="icon" href="/images/phoenixs-world-logo.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@700;800;900&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Phoenix's Space Adventure","url":"https://phoenixsworld.com/space-adventure/",
- "description":"A free 3D space world for kids with the real brightest stars and constellations at their true positions, the Milky Way, named nebulae, all eight planets with facts, a black hole lesson, an asteroid-dodging game, an alien friend, and a spaceship cockpit with gauges and switches. No ads, nothing collected, no flashing effects.",
- "isPartOf":{"@type":"WebSite","name":"Phoenix's World","url":"https://phoenixsworld.com/"},"isAccessibleForFree":true,
- "audience":{"@type":"PeopleAudience","suggestedMinAge":4,"suggestedMaxAge":11},
- "learningResourceType":"interactive game","teaches":"constellations, the planets, what a nebula and a black hole are, gravity, speed and distance, counting"}
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "Phoenix's Space Adventure",
+ "url": "https://phoenixsworld.com/space-adventure/",
+ "description": "A free 3D space world for kids with the real brightest stars and constellations at their true positions, the Milky Way, named nebulae, all eight planets with facts, a black hole lesson, an asteroid-dodging game, an alien friend, and a spaceship cockpit with gauges and switches. No ads, no sign-ups, no flashing effects.",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "Phoenix's World",
+  "url": "https://phoenixsworld.com/"
+ },
+ "isAccessibleForFree": true,
+ "audience": {
+  "@type": "PeopleAudience",
+  "suggestedMinAge": 4,
+  "suggestedMaxAge": 11
+ },
+ "learningResourceType": "interactive game",
+ "teaches": "constellations, the planets, what a nebula and a black hole are, gravity, speed and distance, counting",
+ "image": "https://phoenixsworld.com/images/og/space-adventure.jpg",
+ "inLanguage": "en-US",
+ "mainEntityOfPage": "https://phoenixsworld.com/space-adventure/"
+}
 </script>
 <script type="importmap">{"imports":{"three":"/vendor/three.module.js"}}</script>
 <style>
@@ -275,7 +298,7 @@ label.btn{cursor:pointer}
   <div id="score"><div class="chip" id="stars">⭐ 0 STARDUST</div><div class="chip" id="mode">🚀 SHIP</div><button class="chip small" id="downChip" type="button">⬇️ MOON BASE</button></div>
   <div id="crew"></div>
   <div class="chip" id="where">☀️ SOLAR SYSTEM</div>
-  <div id="right"><button class="btn small gold" id="viewBtn" type="button">🪟 COCKPIT VIEW</button><button class="btn small" id="mapBtn" type="button">🪐 PLANETS</button><button class="btn small" id="shipBtn" type="button">🛸 SHIP</button><button class="btn small green" id="photoBtn" type="button">📸 PHOTO</button><button class="btn small pink" id="evaBtn" type="button">🧑‍🚀 SPACEWALK</button><button class="btn small gold" id="lessonBtn" type="button">📗 LEARN</button><button class="btn small ic" id="faceBtn" type="button">🙂 FACE</button><button class="btn small ic" id="liteBtn" type="button" aria-pressed="false">🐢 LITE</button><button class="btn small ic" id="fsBtn" type="button">⛶ FULL</button><a class="btn small ic" href="/">🏠 HOME</a></div>
+  <div id="right"><button class="btn small gold" id="viewBtn" type="button">🪟 COCKPIT VIEW</button><button class="btn small" id="mapBtn" type="button">🪐 PLANETS</button><button class="btn small" id="shipBtn" type="button">🛸 SHIP</button><button class="btn small green" id="photoBtn" type="button">📸 PHOTO</button><button class="btn small pink" id="evaBtn" type="button">🧑‍🚀 SPACEWALK</button><button class="btn small gold" id="lessonBtn" type="button">📗 LEARN</button><button class="btn small ic" id="faceBtn" type="button">🙂 FACE</button><button class="btn small ic" id="liteBtn" type="button" aria-pressed="false">🐢 LITE</button><button class="btn small ic" id="fsBtn" type="button">⛶ FULL</button><a class="btn small ic" href="/">🏠 HOME</a><a class="btn small ic" href="/phoenix-vr-world/" style="border-radius:14px">🌈 VR</a></div>
   <div id="zoom"><button class="btn" id="zIn" type="button">＋</button><button class="btn" id="zOut" type="button">－</button></div>
   <div id="pad"><span class="x"></span><button data-d="u">⬆️</button><span class="x"></span><button data-d="l">⬅️</button><button class="mid" id="actBtn">GO</button><button data-d="r">➡️</button><span class="x"></span><button data-d="d">⬇️</button><span class="x"></span></div>
   <div id="dash">
@@ -407,10 +430,10 @@ label.btn{cursor:pointer}
   <a href="https://eyes.nasa.gov/apps/solar-system/" target="_blank" rel="noopener"><b>NASA's Eyes</b>A real 3D map of the solar system with every spacecraft in it. Big-kid mode.</a>
  </div>
  <h3 style="font:800 22px Orbitron;color:#7dff9b;margin:22px 0 6px">🛰️ NASA’s live solar system</h3><p class="lead">This is NASA’s real map. Every planet and spacecraft is exactly where it is right now.</p><div class="nasaframe"><iframe src="https://eyes.nasa.gov/apps/solar-system/#/home?interactPrompt=true" title="NASA Eyes on the Solar System" loading="lazy" allowfullscreen></iframe></div>
- <p class="parent">Grown-ups: these links leave Phoenix's World. They are official NASA sites with no ads. Everything on this page stays free, with nothing collected.</p>
+ <p class="parent">Grown-ups: these links leave Phoenix's World. They are official NASA sites with no ads. Everything on this page stays free, with no sign-ups.</p>
 </section>
 
-<footer>Phoenix's World is a free daddy-daughter project. No ads, no sign-ups, nothing collected. <a href="/">Back home</a></footer>
+<footer>Phoenix's World is a free daddy-daughter project. No ads, no sign-ups, free to play. <a href="/">Back home</a></footer>
 </main>
 <div id="guide"><div class="say" id="guideSay">Hi! Follow the yellow path.</div><div class="face" aria-hidden="true"></div></div>
 

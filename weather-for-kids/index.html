@@ -3,154 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Weather for Kids | Phoenix's World</title>
-<meta name="description" content="Weather for Kids — free and ad-free at Phoenix's World. weather for kids, water cycle for kids">
-<meta name="theme-color" content="#ffe4f4">
+<title>Weather Game for Kids: Make the Weather | Phoenix&#x27;s World</title>
+<meta name="description" content="Free weather game for kids. Slide warm and cold, dry and wet to make sun, rain, snow, clouds, storms and rainbows over a little town. Ages 4 to 8.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#dff0ff">
 <link rel="canonical" href="https://phoenixsworld.com/weather-for-kids/">
+<link rel="icon" href="/images/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phoenix's World">
+<meta property="og:title" content="Weather Game for Kids: Make the Weather | Phoenix&#x27;s World">
+<meta property="og:description" content="Free weather game for kids. Slide warm and cold, dry and wet to make sun, rain, snow, clouds, storms and rainbows over a little town. Ages 4 to 8.">
+<meta property="og:url" content="https://phoenixsworld.com/weather-for-kids/">
+<meta property="og:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Weather Game for Kids: Make the Weather | Phoenix&#x27;s World">
+<meta name="twitter:description" content="Free weather game for kids. Slide warm and cold, dry and wet to make sun, rain, snow, clouds, storms and rainbows over a little town. Ages 4 to 8.">
+<meta name="twitter:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/learn/learn.css">
 <link rel="stylesheet" href="/phoenix.css">
-<style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;padding:0}
-body{font:18px/1.6 "Trebuchet MS",Verdana,system-ui,sans-serif;color:#33234a;
-  background:linear-gradient(180deg,#ffe4f4,#f0e6ff 40%,#e2f1ff 72%,#e4fbf1);min-height:100vh}
-.wrap{max-width:min(94vw,700px);margin:0 auto;padding:18px 10px 40px}
-.crumb{font-size:15px;font-weight:800;margin:6px 0 10px}
-.crumb a{color:#7a3ddb}
-h1{font-size:32px;line-height:1.12;margin:6px 0 6px;color:#33234a}
-h1 span{font-size:40px;display:block}
-.intro{font-weight:700;color:#4b3a66;margin:0 0 16px}
-.lesson{border:5px solid #33234a;border-radius:24px;background:#fff;padding:16px;margin:0 0 14px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.lesson h2{margin:0 0 6px;font-size:20px}
-.lesson p{margin:0;font-weight:700;color:#4b3a66}
-.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:4px 12px;
-  border:3px solid #33234a;margin-bottom:8px}
-.t0{background:#ffd0e8}.t1{background:#d3ecff}.t2{background:#e9d8ff}
-.play{border:5px solid #33234a;border-radius:24px;background:#fff;padding:14px;margin:0 0 18px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.play h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.play svg{width:100%;height:auto;display:block;background:#fdf7ff;border-radius:16px;cursor:pointer}
-.play p{text-align:center;font-weight:800;color:#6b5a86;margin:8px 0 0}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
-.more a{display:block;text-decoration:none;border:4px solid #33234a;border-radius:18px;padding:12px 8px;
-  text-align:center;font-weight:800;font-size:15px;color:#33234a;background:#fff0c2}
-footer{text-align:center;color:#6b5a86;font-size:14px;padding:10px 0 30px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-
-.topband{background:linear-gradient(90deg,#ff5fa2,#ffa63d,#ffd84d,#5ed17a,#4fc3f7,#a45cff,#ff5fa2);
-  background-size:400% 100%;animation:slide 18s linear infinite;border-bottom:6px solid #2b1b45;
-  padding:14px 12px;text-align:center}
-@keyframes slide{to{background-position:400% 0}}
-.topband a{color:#fff;text-decoration:none;font-weight:800;font-size:16px;
-  text-shadow:0 3px 0 rgba(43,27,69,.5)}
-.bgshapes{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.bgshapes i{position:absolute;display:block;opacity:.14;animation:tumble linear infinite}
-@keyframes tumble{0%{transform:translateY(12vh) rotate(0)}50%{transform:translateY(-10vh) rotate(180deg)}
-  100%{transform:translateY(12vh) rotate(360deg)}}
-.wrap{position:relative;z-index:1}
-.pal{border:6px solid #2b1b45;border-radius:26px;background:#fff;padding:14px;margin:0 0 16px;
-  box-shadow:0 9px 0 rgba(43,27,69,.16)}
-.pal h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.pal svg{width:100%;height:auto;display:block;border-radius:18px;touch-action:none;cursor:pointer}
-.pal p{text-align:center;font-weight:800;color:#6b5a86;margin:9px 0 0}
-.more a{box-shadow:0 5px 0 rgba(43,27,69,.2)}
+<style>:root{--a:#3a8cf0;--b:#ffd84d;--bg1:#dff0ff;--bg2:#fff5cf;--scene:#bfe3ff;--soft:#fff8fc}.wx-sl{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;width:100%;max-width:520px;font:600 15px Fredoka,sans-serif;margin:0 auto}
+.wx-sl span{font-size:26px;line-height:1}
+.wx-sl input[type=range]{width:100%;height:44px;background:transparent;-webkit-appearance:none;appearance:none;margin:0}
+.wx-sl input[type=range]::-webkit-slider-runnable-track{height:16px;border-radius:8px;border:3px solid #2a1f4d;background:var(--tr)}
+.wx-sl input[type=range]::-moz-range-track{height:10px;border-radius:8px;border:3px solid #2a1f4d;background:var(--tr)}
+.wx-sl input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-17px;border-radius:12px;border:3px solid #2a1f4d;background:#fff;box-shadow:0 4px 0 rgba(42,31,77,.3)}
+.wx-sl input[type=range]::-moz-range-thumb{width:38px;height:38px;border-radius:12px;border:3px solid #2a1f4d;background:#fff}
+.wx-sl input[type=range]:focus-visible{outline:4px solid #7a3ddb;outline-offset:3px;border-radius:12px}
+@keyframes wxrain{from{transform:translateY(-30px)}to{transform:translateY(440px)}}
+@keyframes wxsnow{0%{transform:translate(0,-20px)}50%{transform:translate(14px,200px)}100%{transform:translate(0,420px)}}
+.wx-d{animation:wxrain 1.6s linear infinite}.wx-f{animation:wxsnow 6s linear infinite}
+.wx-fade{transition:opacity 1.2s}
+.wx-stop{transition:stop-color 1.2s}
 </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-592Q0DZ5X9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-592Q0DZ5X9');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Make the Weather: A Game for Kids", "description": "Free weather game for kids. Slide warm and cold, dry and wet to make sun, rain, snow, clouds, storms and rainbows over a little town. Ages 4 to 8.", "url": "https://phoenixsworld.com/weather-for-kids/", "inLanguage": "en-US", "educationalLevel": "Preschool and Early Elementary", "learningResourceType": ["game", "interactive resource"], "isAccessibleForFree": true, "teaches": "How temperature and moisture together make weather such as sun, rain, snow and rainbows", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 4, "suggestedMaxAge": 8}, "publisher": {"@type": "Organization", "name": "Phoenix's World", "url": "https://phoenixsworld.com/"}, "image": "https://phoenixsworld.com/images/fun-games-for-toddlers.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phoenix's World", "item": "https://phoenixsworld.com/"}, {"@type": "ListItem", "position": 2, "name": "Weather for Kids", "item": "https://phoenixsworld.com/weather-for-kids/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does it snow instead of rain?", "acceptedAnswer": {"@type": "Answer", "text": "Snow forms when the air is at or below freezing, so the water in clouds becomes ice crystals that stick together. When it is warmer, the same water falls as rain."}}, {"@type": "Question", "name": "Why can I see a rainbow only sometimes?", "acceptedAnswer": {"@type": "Answer", "text": "You need sunshine and raindrops at the same time, and the sun must be low enough and behind you. That is why rainbows are most common in the morning or late afternoon."}}, {"@type": "Question", "name": "Is the weather in the game realistic?", "acceptedAnswer": {"@type": "Answer", "text": "It is a simple model: cold plus wet makes snow, warm plus wet makes rain, and a little sun with light rain can make a rainbow. Real weather has many more things, like wind and air pressure."}}, {"@type": "Question", "name": "How do the levels differ?", "acceptedAnswer": {"@type": "Answer", "text": "Easy asks for sunny, rainy and snowy. Medium adds cloudy and stormy. Hard also adds rainbows and hides the hint that says what the weather is now."}}, {"@type": "Question", "name": "Does anything flash in the storm?", "acceptedAnswer": {"@type": "Answer", "text": "No. The game avoids lightning flashes. A storm is shown with dark clouds and heavy rain only."}}]}</script>
 </head>
-<body>
-<div class="bgshapes" id="bgshapes" aria-hidden="true"></div>
-<div class="topband"><a href="/">👑 Back to Phoenix's World</a></div>
-<div class="wrap">
-  <p class="crumb"><a href="/">👑 Phoenix's World</a> › Weather for Kids</p>
-  <h1><span>🌦️</span>Weather for Kids</h1>
-  <p class="intro">Weather is what the sky is doing today.</p>
-
-  <div class="lesson"><span class="tag t0">Little kid</span><h2>Weather for Kids</h2><p>Sun means hat. Rain means boots! What is it doing outside right now?</p></div>
-  <div class="lesson"><span class="tag t1">Big kid</span><h2>Weather for Kids</h2><p>Rain is water that floated up, gathered into clouds, and got too heavy to stay.</p></div>
-  <div class="lesson"><span class="tag t2">Super big kid</span><h2>Weather for Kids</h2><p>That is the <b>water cycle</b>: evaporation, condensation, precipitation, and round again forever.</p></div>
-  
-
-  <div class="pal">
-    <h2>🎨 Colour it in!</h2>
-    <svg id="colorin" viewBox="0 0 400 230" aria-label="Tap a colour then tap a shape"></svg>
-    <p id="colorTip">Tap a colour at the bottom, then tap a shape!</p>
-  </div>
-
-  <div class="play">
-    <h2>⭐ Your turn!</h2>
-    <svg id="tap" viewBox="0 0 400 200" aria-label="Tap the stars"></svg>
-    <p id="tapTip">Tap stars and name a kind of weather.</p>
-  </div>
-
-  <h2 style="text-align:center;color:#5a3d86;font-size:22px;margin:18px 0 8px">More to explore</h2>
-  <div class="more"><a href="/counting-for-toddlers/">Counting For Toddlers</a><a href="/simple-addition-for-kids/">Simple Addition For Kids</a><a href="/learn-colors-for-kids/">Learn Colors For Kids</a><a href="/alphabet-for-kids/">Alphabet For Kids</a></div>
-
-  <div id="phoenix"></div>
-</div>
-<footer>Made by a dad and his daughter. No ads, no sign-ups, nothing collected.</footer>
-
+<body data-pw="page">
+<header class="lt"><a class="home" href="/"><b aria-hidden="true">&#128081;</b> Phoenix's World</a><div class="tools"><span class="tot"><span aria-hidden="true">&#11088;</span> <b id="lgStars">0</b></span><button class="lg-mute" id="lgMute" type="button" aria-label="Sound"></button></div></header>
+<main class="lg-wrap">
+<h1>Make the Weather: A Game for Kids</h1>
+<p class="lead">Slide warm to cold and dry to wet. Watch the little town change, then make the weather the kitty asks for.</p>
+<section class="lg-game" aria-label="Weather maker game">
+<div class="lg-bar"><div class="lg-lv" id="lgLv" role="group" aria-label="Level"></div><div class="lg-pips" id="lgPips"></div></div>
+<div class="lg-stage" id="lgStage"><noscript><p style="padding:20px">This game needs JavaScript turned on.</p></noscript></div>
+<p class="lg-msg" id="lgMsg" role="status" aria-live="polite"></p>
+</section>
+<section class="lg-sec">
+<h2>Fun weather facts</h2>
+<ul class="lg-facts"><li>Weather is what the air outside is doing right now. <b>Climate</b> is the usual weather in a place over many years.</li><li>Clouds are made of tiny drops of water or ice floating in the air. When the drops grow heavy, they fall as <b>rain</b>.</li><li>If the air is cold enough, water freezes and falls as <b>snow</b>. Every snowflake has six sides.</li><li>A <b>rainbow</b> appears when sunlight shines through raindrops. You need the sun behind you and rain in front of you.</li><li><b>Thunder</b> is the sound of lightning heating the air so fast that it booms. You always see lightning before you hear thunder, because light travels faster than sound.</li><li><b>Wind</b> is moving air. It moves from places of higher air pressure to places of lower air pressure.</li></ul>
+</section>
+<section class="lg-sec">
+<h2>How to play this at home</h2>
+<p>Weather is the easiest science to study, because it happens right outside your door.</p><ol><li><b>Weather window.</b> Each morning, look out the window together. Is it sunny, cloudy, rainy or snowy? Mark it on a simple calendar with a sticker.</li><li><b>Rain gauge.</b> Cut the top off a clear plastic bottle, flip it into the base, and add a ruler marked with tape. Measure after a rainy day.</li><li><b>Make a cloud in a jar.</b> Put a little hot water in a jar, set a plate of ice on top and watch mist swirl. A grown-up should handle the hot water.</li><li><b>Rainbow maker.</b> On a sunny day, spray a fine mist from a hose with the sun behind you. Look for the colors.</li></ol><p>Talk about what to wear in each kind of weather. It helps children connect what they see to what they do.</p>
+</section>
+<section class="lg-sec">
+<h2>Questions grown-ups ask</h2>
+<h3>Why does it snow instead of rain?</h3><p>Snow forms when the air is at or below freezing, so the water in clouds becomes ice crystals that stick together. When it is warmer, the same water falls as rain.</p><h3>Why can I see a rainbow only sometimes?</h3><p>You need sunshine and raindrops at the same time, and the sun must be low enough and behind you. That is why rainbows are most common in the morning or late afternoon.</p><h3>Is the weather in the game realistic?</h3><p>It is a simple model: cold plus wet makes snow, warm plus wet makes rain, and a little sun with light rain can make a rainbow. Real weather has many more things, like wind and air pressure.</p><h3>How do the levels differ?</h3><p>Easy asks for sunny, rainy and snowy. Medium adds cloudy and stormy. Hard also adds rainbows and hides the hint that says what the weather is now.</p><h3>Does anything flash in the storm?</h3><p>No. The game avoids lightning flashes. A storm is shown with dark clouds and heavy rain only.</p>
+</section>
+<section class="lg-sec">
+<h2>More to explore</h2>
+<ul class="lg-links"><li><a href="/science-for-toddlers/"><span aria-hidden="true">🔬</span> Science</a></li><li><a href="/space-facts-for-kids/"><span aria-hidden="true">🚀</span> Space Facts</a></li><li><a href="/animal-facts-for-kids/"><span aria-hidden="true">🦁</span> Animal Facts</a></li><li><a href="/learn-colors-for-kids/"><span aria-hidden="true">🎨</span> Colors</a></li><li><a class="w" href="/day-at-water-park/"><span aria-hidden="true">🌊</span> Day at the Water Park (3D)</a></li><li><a class="w" href="/phoenix-goes-camping/"><span aria-hidden="true">🏕️</span> Phoenix Goes Camping (3D)</a></li><li><a class="vr" href="/phoenix-vr-world/"><span aria-hidden="true">🥽</span> Visit Phoenix's VR World</a></li></ul>
+</section>
+</main>
+<footer class="lg-foot">Free, no ads, no sign-ups. <a href="/">Back to Phoenix's World</a></footer>
+<div id="phoenix"></div>
+<script src="/learn/learn.js"></script>
 <script>
 (function(){
-  var NS='http://www.w3.org/2000/svg',D=document;
-  function el(t,a,p){var e=D.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
-  function rnd(a,b){return a+Math.random()*(b-a);}
-  function say(t){if(window.PWspeak)window.PWspeak(t);}
-
-  /* tumbling background */
-  (function(){var b=D.getElementById('bgshapes'),
-    C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'];
-   for(var i=0;i<10;i++){var s=D.createElement('i'),z=rnd(60,180);
-    s.style.left=rnd(-5,95)+'vw';s.style.top=rnd(-5,95)+'vh';
-    s.style.width=s.style.height=z+'px';s.style.background=C[i%C.length];
-    s.style.borderRadius=i%3===0?'50%':(i%3===1?'24%':'60% 40% 55% 45% / 45% 55% 45% 55%');
-    s.style.animationDuration=rnd(16,38)+'s';s.style.animationDelay=(-rnd(0,18))+'s';b.appendChild(s);}})();
-
-  /* tap-the-stars counter */
-  (function(){
-    var svg=D.getElementById('tap'),tip=D.getElementById('tapTip'),n=0,total=6;
-    el('rect',{x:0,y:0,width:400,height:200,fill:'#fdf7ff'},svg);
-    for(var i=0;i<total;i++){
-      var x=46+i*62,y=100+(i%2?-28:28);
-      var g=el('g',{transform:'translate('+x+','+y+')',style:'cursor:pointer'},svg);
-      el('path',{d:'M0 -26 L7 -8 L26 -7 L11 4 L16 23 L0 12 L-16 23 L-11 4 L-26 -7 L-7 -8 Z',
-        fill:'#ffd84d',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round'},g);
-      (function(g){g.addEventListener('click',function(){
-        if(g.dataset.done)return;g.dataset.done=1;
-        g.style.transition='opacity .3s,transform .3s';g.style.opacity=.3;n++;
-        tip.textContent=n===total?'You got all '+total+'! Say it out loud: '+total+'. ⭐':'You tapped '+n+'…';
-        if(n===total)say('You tapped all <b>'+total+'</b>! Brilliant counting.');});})(g);
-    }
-  })();
-
-  /* colour-in: tap a shape to fill it */
-  (function(){
-    var svg=D.getElementById('colorin'),tip=D.getElementById('colorTip'),
-        C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'],cur=C[0],done=0;
-    el('rect',{x:0,y:0,width:400,height:230,fill:'#fff'},svg);
-    var parts=[
-      {d:'M200 40 l40 74 h-80z'},{d:'M120 130 h70 v70 h-70z'},
-      {d:'M290 165 m-38 0 a38 38 0 1 0 76 0 a38 38 0 1 0 -76 0'},
-      {d:'M40 120 q38 -34 74 0 q-38 40 -74 0z'}
-    ];
-    parts.forEach(function(p){
-      var s=el('path',{d:p.d,fill:'#fff',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round',
-        style:'cursor:pointer'},svg);
-      s.addEventListener('click',function(){
-        if(s.getAttribute('fill')==='#fff')done++;
-        s.setAttribute('fill',cur);
-        tip.textContent=done>=parts.length?'All coloured in! 🎨 Tap a colour and go again.':'Shapes coloured: '+done;
-      });
-    });
-    C.forEach(function(c,i){
-      var b=el('circle',{cx:36+i*62,cy:212,r:15,fill:c,stroke:'#2b1b45','stroke-width':4,
-        style:'cursor:pointer'},svg);
-      b.addEventListener('click',function(){cur=c;});
-    });
-  })();
+var G=0;
+var SKY={sunny:['#6fcbff','#d9f3ff'],partly:['#82d0ff','#e4f4ff'],cloudy:['#a9b8c9','#d9e0e8'],rainy:['#7a8aa0','#b8c3cf'],snowy:['#c7d5e6','#f0f4fa'],stormy:['#454e63','#7b8498'],rainbow:['#9bd6ff','#eaf7ff']};
+var NAME={sunny:'sunny',partly:'partly cloudy',cloudy:'cloudy',rainy:'rainy',snowy:'snowy',stormy:'stormy',rainbow:'rainbow weather'};
+var TG=[['sunny','rainy','snowy'],['sunny','rainy','snowy','cloudy','stormy'],['sunny','rainy','snowy','cloudy','stormy','rainbow']];
+function wx(t,w){if(w<25)return 'sunny';if(w<50)return 'partly';if(w<70)return (t>=10&&w>=56&&w<=64)?'rainbow':'cloudy';if(w<88)return t>0?'rainy':'snowy';return t>0?'stormy':'snowy';}
+function start(lv,st){var my=++G,svg=L.mk('svg',{viewBox:'0 0 600 400','class':'lg-svg','aria-label':'Little town weather'},st),tray=L.mk('div',{'class':'lg-tray','style':'flex-direction:column;align-items:center;gap:6px'},st);
+ L.defs(svg,'<linearGradient id="wSk" x1="0" y1="0" x2="0" y2="1"><stop id="wS1" class="wx-stop" offset="0" stop-color="#6fcbff"/><stop id="wS2" class="wx-stop" offset="1" stop-color="#d9f3ff"/></linearGradient>'+L.lin('wRf','#ff7a5a','#c93a3a')+L.lin('wWl','#fff2cf','#ffd9a0'));
+ var h='<rect width="600" height="400" fill="url(#wSk)"/>';
+ h+='<g id="wSun" class="wx-fade"><g class="lg-spin" style="transform-origin:120px 80px">';for(var i=0;i<12;i++)h+='<path d="M120 14 l8 20 h-16z" fill="#ffc21a" transform="rotate('+(i*30)+' 120 80)"/>';h+='</g><circle cx="120" cy="80" r="40" fill="#ffe45c"/><circle cx="108" cy="68" r="12" fill="#fff" opacity=".4"/></g>';
+ h+='<g id="wRb" class="wx-fade" opacity="0"><path d="M260 250 A160 160 0 0 1 580 250" stroke="#ff5f6d" stroke-width="14" fill="none"/><path d="M270 250 A150 150 0 0 1 570 250" stroke="#ffb02e" stroke-width="14" fill="none"/><path d="M280 250 A140 140 0 0 1 560 250" stroke="#ffe45c" stroke-width="14" fill="none"/><path d="M290 250 A130 130 0 0 1 550 250" stroke="#5ed17a" stroke-width="14" fill="none"/><path d="M300 250 A120 120 0 0 1 540 250" stroke="#4fc3f7" stroke-width="14" fill="none"/><path d="M310 250 A110 110 0 0 1 530 250" stroke="#a45cff" stroke-width="14" fill="none"/></g>';
+ h+='<g id="wCl1" class="wx-fade" opacity="0"><g class="lg-float">'+L.cloud(300,80,1.3)+'</g>'+L.cloud(470,60,.9)+'</g><g id="wCl2" class="wx-fade" opacity="0"><g class="lg-float">'+L.cloud(180,120,1.5,.95)+'</g>'+L.cloud(400,110,1.5,.95)+L.cloud(540,140,1.1)+'</g><g id="wCl3" class="wx-fade" opacity="0" fill="#5a6277"><g style="filter:brightness(.55)">'+L.cloud(120,70,1.6)+L.cloud(320,60,1.8)+L.cloud(520,80,1.5)+'</g></g>';
+ h+='<rect y="300" width="600" height="100" fill="#6bcf6a"/><rect id="wGr" class="wx-fade" y="300" width="600" height="100" fill="#fff" opacity="0"/><path d="M0 300 Q150 284 300 300 T600 296 V306 H0Z" fill="#fff" opacity="0" id="wSn"/>';
+ h+='<g transform="translate(160,250)"><rect x="-70" y="-40" width="140" height="90" fill="url(#wWl)" stroke="#2a1f4d" stroke-width="4"/><path d="M-84 -38 L0 -100 L84 -38Z" fill="url(#wRf)" stroke="#2a1f4d" stroke-width="4" stroke-linejoin="round"/><rect x="40" y="-96" width="20" height="36" fill="#a8693a" stroke="#2a1f4d" stroke-width="3"/><rect x="-20" y="-6" width="40" height="56" fill="#8a5a2b" stroke="#2a1f4d" stroke-width="3"/><rect x="-60" y="-24" width="30" height="30" fill="#bfeaff" stroke="#2a1f4d" stroke-width="3"/><rect id="wWin" x="34" y="-24" width="30" height="30" fill="#bfeaff" stroke="#2a1f4d" stroke-width="3" style="transition:fill 1.2s"/></g>';
+ h+='<g transform="translate(330,270)"><rect x="-8" y="0" width="16" height="50" fill="#8a5a2b"/><circle cy="-10" r="42" fill="#3fb25a"/><circle cx="-24" cy="6" r="26" fill="#37a552"/><circle cx="24" cy="6" r="26" fill="#37a552"/></g>';
+ h+='<g transform="translate(455,310) scale(.62)">'+L.cat({c1:'#ffd0a0',c2:'#f0944a',crown:true})+'</g>';
+ var dr='';for(i=0;i<26;i++)dr+='<path class="wx-d" d="M'+(i*23+6)+' 0 l-4 14" stroke="#4a8fe0" stroke-width="3" stroke-linecap="round" style="animation-delay:-'+(Math.random()*1.6).toFixed(2)+'s"/>';
+ var sn='';for(i=0;i<22;i++)sn+='<circle class="wx-f" cx="'+(i*28+10)+'" cy="0" r="'+(i%3?4:6)+'" fill="#fff" style="animation-delay:-'+(Math.random()*6).toFixed(2)+'s;animation-duration:'+(5+Math.random()*3).toFixed(1)+'s"/>';
+ h+='<g id="wRn" class="wx-fade" opacity="0">'+dr+'</g><g id="wSw" class="wx-fade" opacity="0">'+sn+'</g>';
+ svg.insertAdjacentHTML('beforeend',h);
+ var $=function(i){return svg.querySelector('#'+i);};
+ function row(l,r,ic1,ic2,lab,min,max,v,tr){var d=L.mk('label',{'class':'wx-sl',style:'--tr:'+tr},tray,'<span aria-hidden="true">'+ic1+'</span><input type="range" min="'+min+'" max="'+max+'" value="'+v+'" aria-label="'+lab+'"><span aria-hidden="true">'+ic2+'</span>');return d.querySelector('input');}
+ var T=row(0,0,'❄️','☀️','How warm? From cold to hot',-10,35,15,'linear-gradient(90deg,#9bd6ff,#fff2a0,#ff9a5a)'),Wt=row(0,0,'🌵','💧','How wet? From dry to wet',0,100,15,'linear-gradient(90deg,#ffe9a8,#bfe6ff,#4a8fe0)');
+ var ok=L.mk('button',{'class':'lg-btn big go','type':'button'},tray,'Make this weather!'),r=0,tgt='',last='',cur='sunny';
+ function upd(){var t=+T.value,w=+Wt.value,c=wx(t,w);cur=c;var s=SKY[c];$('wS1').setAttribute('stop-color',s[0]);$('wS2').setAttribute('stop-color',s[1]);
+  $('wSun').setAttribute('opacity',(c==='sunny'||c==='rainbow')?1:(c==='partly'?.9:0));$('wRb').setAttribute('opacity',c==='rainbow'?.9:0);
+  $('wCl1').setAttribute('opacity',(c==='partly'||c==='rainbow')?1:0);$('wCl2').setAttribute('opacity',(c==='cloudy'||c==='rainy'||c==='snowy')?1:0);$('wCl3').setAttribute('opacity',c==='stormy'?1:0);
+  $('wRn').setAttribute('opacity',(c==='rainy'||c==='stormy')?(c==='stormy'?1:.75):(c==='rainbow'?.3:0));$('wSw').setAttribute('opacity',c==='snowy'?1:0);
+  $('wGr').setAttribute('opacity',(t<=0&&w>=70)||t<=-3?.9:0);$('wWin').setAttribute('fill',(c==='cloudy'||c==='rainy'||c==='stormy'||c==='snowy')?'#ffe45c':'#bfeaff');
+  if(lv<2)L.say('Right now it is '+NAME[c]+'. Kitty wants '+NAME[tgt]+'!');}
+ function round(){if(my!==G)return;L.pips(r,5);var l=TG[lv],t;do{t=L.pick(l);}while(t===last&&l.length>1);tgt=last=t;upd();if(lv===2)L.say('Slide the sliders to make '+NAME[tgt]+'!');}
+ T.oninput=Wt.oninput=upd;
+ ok.onclick=function(){if(cur!==tgt){L.oops('Almost! That is '+NAME[cur]+'. Slide to make '+NAME[tgt]+'.');return;}L.good('Yes! That is '+NAME[tgt]+'. Great weather making!');L.pips(r+1,5);ok.disabled=true;setTimeout(function(){if(my!==G)return;ok.disabled=false;r++;if(r>=5)L.win('You made five kinds of weather.');else round();},1900);};
+ round();}
+L.init({slug:'weather-for-kids',rounds:5,start:start});
 })();
+
 </script>
 <script src="/phoenix.js"></script>
 </body>

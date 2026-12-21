@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Phoenix's World VR | Free Controller-Free VR for Kids</title>
+<meta name="description" content="Step inside a magical kids' VR world with no controllers. Ride a rainbow river, fly a dragon and visit a castle, in a headset or on any screen. Free.">
+<meta name="theme-color" content="#ff5fae">
+<link rel="canonical" href="https://phoenixsworld.com/phoenix-vr-world/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phoenix's World">
+<meta property="og:title" content="Phoenix's World VR: step inside. No controllers needed.">
+<meta property="og:description" content="Ride the rainbow river, fly Glimmer the dragon and make music in a real fairy-tale castle. Works in a VR headset or on any phone, tablet or laptop.">
+<meta property="og:url" content="https://phoenixsworld.com/phoenix-vr-world/">
+<meta property="og:image" content="https://phoenixsworld.com/images/og/phoenix-vr-world.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pastel castle above a waterfall and a glowing rainbow river, with Princess Phoenix waving from the dock">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://phoenixsworld.com/images/og/phoenix-vr-world.jpg">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="rating" content="general">
+<link rel="icon" href="/images/favicon.png"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js"}}</script>
+<link rel="modulepreload" href="/vendor/three.module.js"><link rel="modulepreload" href="/phoenix-vr-world/js/main.js?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["WebApplication","VideoGame"],"@id":"https://phoenixsworld.com/phoenix-vr-world/#app","name":"Phoenix's World VR","url":"https://phoenixsworld.com/phoenix-vr-world/","image":"https://phoenixsworld.com/images/og/phoenix-vr-world.jpg","description":"A free, controller-free virtual reality world for kids and families with six gentle adventures: a rainbow river boat ride, hide and seek, bubble spelling, a dragon flight, a castle music game and wish lanterns.","applicationCategory":"GameApplication","applicationSubCategory":"Educational game","genre":["Educational","Adventure","Family"],"gamePlatform":["WebXR","Meta Quest","Web browser"],"operatingSystem":"Any with a modern web browser","browserRequirements":"Requires WebGL 2. WebXR is optional.","isAccessibleForFree":true,"inLanguage":"en-US","playMode":"SinglePlayer","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Phoenix's World","url":"https://phoenixsworld.com/"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Phoenix's World","item":"https://phoenixsworld.com/"},{"@type":"ListItem","position":2,"name":"Phoenix's World VR","item":"https://phoenixsworld.com/phoenix-vr-world/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do you need controllers to play?","acceptedAnswer":{"@type":"Answer","text":"No. Look at something until the rainbow ring fills up, or point and pinch with your fingers, or reach out and touch it. If you only want to look around and never use your hands, that works too."}},
+{"@type":"Question","name":"Do you need a VR headset?","acceptedAnswer":{"@type":"Answer","text":"No. The whole world plays on a phone, tablet, laptop or desktop. Drag to look around and tap things. A headset simply puts you inside it."}},
+{"@type":"Question","name":"What age is it for?","acceptedAnswer":{"@type":"Answer","text":"On a regular screen it is made for ages 2 to 9 playing with a grown-up. In a headset, follow the headset maker's age rule. Meta says children under 10 cannot use a Quest headset, and ages 10 to 12 need an account a parent sets up and manages."}},
+{"@type":"Question","name":"Will it make my child dizzy?","acceptedAnswer":{"@type":"Answer","text":"It is built to be gentle. You play sitting down, places change with a slow, soft fade, and the boat and dragon move slowly. The edges of the view soften while you fly. Everyone is different, so stop and take a break at the first sign of feeling unwell."}},
+{"@type":"Question","name":"Are there flashing lights?","acceptedAnswer":{"@type":"Answer","text":"The world is designed without strobing or flashing effects. Sparkles fade in and out, and day turns to night over several seconds. If anyone in your family is sensitive to light, talk with a doctor before using any headset."}},
+{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There are no ads, no sign-ups and nothing to buy."}}]}]}
+</script>
+<style>
+:root{--ink:#2c1548;--pink:#ff4d9d;--gold:#ffd23f;--sky:#17b7e8;--grape:#7a35e8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}body{margin:0;font:700 18px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:#fff5fb;overflow-x:hidden}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.015em;text-wrap:balance}button{font-family:inherit}
+:focus-visible{outline:4px solid var(--gold);outline-offset:3px}
+.stage{position:relative;height:100vh;height:100svh;min-height:520px;background:linear-gradient(#9ed0ff,#ffd2e4 62%,#9fd9a0);overflow:hidden}
+#view{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.2s;outline:0}.ready #view{opacity:1}
+.playing{overflow:hidden}.playing .stage{position:fixed;inset:0;z-index:50;height:100%;min-height:0}.playing #view{touch-action:none}
+.hero{position:absolute;left:0;right:0;bottom:0;padding:120px 20px max(26px,env(safe-area-inset-bottom));text-align:center;color:#fff;background:linear-gradient(transparent,rgba(44,14,82,.80) 58%);transition:opacity .5s;pointer-events:none}.hero>*{pointer-events:auto}.playing .hero{opacity:0;visibility:hidden}
+.hero h1{font-size:clamp(38px,8vw,76px);font-weight:700;text-shadow:0 4px 22px rgba(40,8,80,.65)}.hero p{margin:8px 0 18px;font-size:clamp(18px,2.4vw,23px);text-shadow:0 2px 10px rgba(40,8,80,.7)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{border:0;border-radius:14px;padding:17px 26px;min-height:60px;font:700 21px/1.1 Fredoka,sans-serif;cursor:pointer;color:#fff;box-shadow:0 6px 0 rgba(36,8,70,.45);transition:transform .12s,box-shadow .12s;text-decoration:none;display:inline-block}.btn:active{transform:translateY(5px);box-shadow:0 1px 0 rgba(36,8,70,.45)}
+.b1{background:linear-gradient(#ff6db1,#e0277f)}.b2{background:linear-gradient(#8d55f2,#6424cf)}#btnVR{display:none}.hasvr #btnVR{display:inline-block}.cta .btn:disabled{opacity:.6}
+.home{position:absolute;top:max(12px,env(safe-area-inset-top));left:12px;z-index:3;background:rgba(255,255,255,.93);color:var(--ink);border-radius:12px;padding:10px 15px;min-height:44px;font:600 16px/1.5 Fredoka,system-ui,sans-serif;text-decoration:none}.playing .home{display:none}
+#note{max-width:560px;margin:14px auto 0;background:#fff;color:var(--ink);border-radius:12px;padding:12px 16px;font-size:16px}
+.load{position:absolute;inset:0;display:grid;place-items:center;font:600 24px Fredoka,system-ui,sans-serif;color:#4a2378;transition:opacity .6s;pointer-events:none}.ready .load{opacity:0}
+.hud{position:absolute;inset:0;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .5s}.playing .hud{opacity:1;visibility:visible}.hud button{pointer-events:auto}
+.tools{position:absolute;top:max(10px,env(safe-area-inset-top));right:10px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 130px)}.tools button,#jewels{border:0;border-radius:11px;background:rgba(255,255,255,.93);color:var(--ink);font:600 15px/1 Fredoka,system-ui,sans-serif;padding:0 13px;min-height:46px;cursor:pointer}
+#jewels{position:absolute;top:max(10px,env(safe-area-inset-top));left:10px;display:grid;place-items:center;font-size:17px}
+.places{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;padding:10px 10px max(12px,env(safe-area-inset-bottom))}.places button{flex:0 1 132px;min-width:0;border:3px solid #fff;border-radius:14px;background:rgba(58,22,104,.86);color:#fff;font:600 14px/1.1 Fredoka,system-ui,sans-serif;padding:7px 4px 9px;min-height:66px;cursor:pointer;position:relative}.places i{display:block;font:normal 27px/1.15 "Noto Color Emoji","Apple Color Emoji",sans-serif}.places [aria-current=true]{background:var(--pink)}.places .done::after{content:"💎";position:absolute;top:-10px;right:-5px;font-size:19px}
+#caption{position:absolute;width:max-content;left:50%;bottom:104px;transform:translateX(-50%);max-width:min(92%,640px);background:rgba(44,14,82,.90);color:#fff;border-radius:14px;padding:11px 18px;font-size:19px;line-height:1.35;text-align:center;opacity:0;transition:opacity .35s}#caption.on{opacity:1}
+@media(max-width:620px){.places{gap:5px;padding-left:6px;padding-right:6px}.places button{font-size:0;min-height:56px;border-width:2px}.places i{font-size:28px}.tools button{font-size:0;width:46px;padding:0}.tools button::first-letter{font-size:20px}#caption{bottom:86px;font-size:18px}.btn{width:100%;max-width:340px}}
+main{max-width:1080px;margin:0 auto;padding:64px 22px 30px}section{margin:0 0 68px}main h2{font-size:clamp(30px,4.6vw,46px);margin-bottom:14px}.lead{font-size:20px;max-width:64ch;margin:0 0 26px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0;padding:0;list-style:none}.steps li{border-radius:18px;padding:22px 22px 24px;color:#fff}.steps li:nth-child(1){background:#c91f72}.steps li:nth-child(2){background:#6b2bd6}.steps li:nth-child(3){background:#0a6f98}.steps h3{font-size:25px;margin-bottom:6px}.steps p{margin:0}
+.adv{display:grid;grid-template-columns:1fr 1fr;gap:4px 44px}.adv div{padding:18px 0;border-bottom:3px solid #ffd0e8}.adv h3{font-size:23px;color:#b0185f;margin-bottom:4px}.adv p{margin:0}
+.parents{background:#fff;border:4px solid #ffc3e0;border-radius:22px;padding:clamp(22px,4vw,42px)}.parents li{margin-bottom:9px}
+details{border-bottom:3px solid #ffd0e8;padding:15px 0}summary{font:600 21px/1.3 Fredoka,system-ui,sans-serif;cursor:pointer;min-height:32px}details p{margin:8px 0 4px;max-width:70ch}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{background:#fff;border:3px solid #d9c1ff;border-radius:12px;padding:11px 16px;color:#5a1fb8;text-decoration:none;font-weight:800}
+footer{text-align:center;padding:10px 20px 44px;font-size:16px}footer a{color:#8a1a55}
+@media(max-width:760px){.steps,.adv{grid-template-columns:1fr}main{padding-top:46px}}
+.nogl .load{display:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="stage" id="top">
+  <canvas id="view" tabindex="0" aria-label="A magical 3D world with a castle and a rainbow river. Drag to look around and tap things to play. On a keyboard, use the arrow keys to look, N to find the next thing, and Enter to pick it."></canvas>
+  <div class="load" aria-hidden="true">Filling the river with rainbows…</div>
+  <a class="home" href="/">👑 Phoenix's World</a>
+  <div class="hero">
+    <h1>Step inside Phoenix's World</h1>
+    <p>Magical VR for kids. No controllers. Just look and play.</p>
+    <div class="cta"><button class="btn b1" id="btnVR" type="button">🥽 Enter in VR</button><button class="btn b2" id="btnPlay" type="button">🌈 Play on this screen</button></div>
+    <p id="note" role="status" hidden></p>
+  </div>
+  <div class="hud">
+    <div id="jewels" aria-live="polite">💎 0 of 6</div>
+    <div class="tools"><button id="btnTime" type="button">🌅 Sunset</button><button id="btnSound" type="button" aria-pressed="true">🔊 Sound</button><button id="btnFull" type="button">⛶ Full screen</button><button id="btnExit" type="button">✖ Leave</button></div>
+    <div id="caption" role="status" aria-live="polite"></div>
+    <nav class="places" aria-label="Places to visit"><button type="button" data-go="dock" aria-label="Rainbow River"><i>🌈</i>Rainbow River</button><button type="button" data-go="garden" aria-label="Hide and Seek"><i>🐰</i>Hide and Seek</button><button type="button" data-go="bubbles" aria-label="Bubble Cove"><i>🫧</i>Bubble Cove</button><button type="button" data-go="dragon" aria-label="Dragon Hill"><i>🐉</i>Dragon Hill</button><button type="button" data-go="castle" aria-label="The Castle"><i>🏰</i>The Castle</button><button type="button" data-go="lantern" aria-label="Wish Lanterns"><i>🏮</i>Wish Lanterns</button></nav>
+  </div>
+</div>
+<main>
+  <section><h2>Your eyes and hands are the magic</h2><p class="lead">Little hands and controllers don't mix, so Phoenix threw them out. Sit down, get comfy and pick the way that feels best.</p>
+    <ol class="steps"><li><h3>👀 Look</h3><p>Look at something. A rainbow ring fills up, and it's yours.</p></li><li><h3>🤏 Pinch</h3><p>Point your hand and pinch two fingers together to pick things far away.</p></li><li><h3>🖐️ Touch</h3><p>Reach out and pop a bubble. Hold still and a butterfly may land on you.</p></li></ol></section>
+  <section><h2>Six adventures, six crown jewels</h2><p class="lead">Win all six and Phoenix throws a party in the sky. You can't lose, and you can play again as often as you like.</p>
+    <div class="adv"><div><h3>🌈 The Rainbow River</h3><p>Ride a swan boat to the waterfall and catch gems in all seven rainbow colors.</p></div><div><h3>🐰 Hide and Seek Garden</h3><p>Five shy animals are in the bushes. Count them as they hop out.</p></div><div><h3>🫧 Bubble Cove</h3><p>See the picture, pop the letters in order and spell the word.</p></div><div><h3>🐉 Dragon Hill</h3><p>Fly with Glimmer over the towers and count ten golden stars.</p></div><div><h3>🏰 Phoenix's Castle</h3><p>Walk into the Rainbow Hall and copy the song of the crystal bells.</p></div><div><h3>🏮 Wish Lantern Lake</h3><p>Send five kind words into a starry sky: I am kind. I am brave. I am loved.</p></div></div></section>
+  <section class="parents"><h2>For grown-ups</h2>
+    <ul><li><b>Headset ages.</b> Meta says children under 10 can't use a Quest headset, and ages 10 to 12 need an account that a parent creates and manages. <a href="https://www.meta.com/quest/parent-info/" rel="noopener">Read Meta's parent guide</a>. Younger kids get the same world on a phone, tablet or laptop.</li><li><b>Stay close.</b> Play seated with clear space around the chair, and take a break after 10 to 15 minutes.</li><li><b>Made to be gentle.</b> Slow rides, soft fades and no strobing effects.</li><li><b>No typing, no chat, no strangers.</b> It's single player, with no ads and no sign-ups. Your child's jewels are saved only on your own device.</li><li><b>To open it on a Quest.</b> Go to phoenixsworld.com in the Meta Quest Browser, open this page and choose Enter in VR. Turn on hand tracking in your headset settings, then set the controllers down.</li></ul></section>
+  <section><h2>Questions families ask</h2>
+    <details><summary>Do you need controllers to play?</summary><p>No. Look at something until the rainbow ring fills up, or point and pinch with your fingers, or reach out and touch it. If you only want to look around and never use your hands, that works too.</p></details>
+    <details><summary>Do you need a VR headset?</summary><p>No. The whole world plays on a phone, tablet, laptop or desktop. Drag to look around and tap things. A headset simply puts you inside it.</p></details>
+    <details><summary>What age is it for?</summary><p>On a regular screen it is made for ages 2 to 9 playing with a grown-up. In a headset, follow the headset maker's age rule. Meta says children under 10 cannot use a Quest headset, and ages 10 to 12 need an account a parent sets up and manages.</p></details>
+    <details><summary>Will it make my child dizzy?</summary><p>It is built to be gentle. You play sitting down, places change with a slow, soft fade, and the boat and dragon move slowly. The edges of the view soften while you fly. Everyone is different, so stop and take a break at the first sign of feeling unwell.</p></details>
+    <details><summary>Are there flashing lights?</summary><p>The world is designed without strobing or flashing effects. Sparkles fade in and out, and day turns to night over several seconds. If anyone in your family is sensitive to light, talk with a doctor before using any headset.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. There are no ads, no sign-ups and nothing to buy.</p></details></section>
+  <section><h2>More worlds to visit</h2><div class="links"><a href="/phoenix-imagination-castle/">🏰 Candy Castle</a><a href="/space-adventure/">🚀 Space Adventure</a><a href="/phoenix-goes-to-zoo/">🦁 Zoo and Rescue</a><a href="/phoenix-pirate-island/">🏝️ Pirate Island</a><a href="/phoenix-goes-camping/">⛺ Camping</a><a href="/day-at-water-park/">💦 Splash Kingdom</a><a href="/phoenix-dollhouse/">🏡 Dollhouse</a><a href="/phoenix-goes-to-park/">🛝 Sparkle Park</a><a href="/learn-colors-for-kids/">🎨 Learn Colors</a><a href="/letter-sounds-phonics/">🔤 Letter Sounds</a><a href="/affirmations-for-kids/">✨ I Am Amazing</a></div></section>
+</main>
+<footer>Made by a dad and his daughter. <a href="/">Back to Phoenix's World</a></footer>
+<noscript>This world needs JavaScript turned on.</noscript>
+<script type="module" src="/phoenix-vr-world/js/main.js?v=1"></script>
+<script>if(!document.createElement('canvas').getContext('webgl2')){var n=document.getElementById('note');n.textContent='This device can\u2019t draw the 3D world. Try a newer phone, tablet or laptop, or visit Phoenix\u2019s other games.';n.hidden=false;document.getElementById('btnPlay').disabled=true}</script>
+</body>
+</html>

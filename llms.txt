@@ -1,0 +1,43 @@
+# Phoenix's World
+
+> Phoenix's World is a free collection of learning games and 3D play worlds for kids ages 2 to 9, made by a dad and his daughter. It has no ads and no sign-ups. Everything runs in a web browser on phones, tablets, laptops and desktops, with nothing to download. Kids are guided by Princess Phoenix Sparkles.
+
+Canonical site: https://phoenixsworld.com/
+
+## Featured
+- [Phoenix's World VR](https://phoenixsworld.com/phoenix-vr-world/): A magical, controller-free VR world. Ride a rainbow river to Phoenix's castle, fly a friendly dragon, pop spelling bubbles, play crystal music, play hide-and-seek and float wish lanterns. Also plays on a phone, tablet or laptop with no headset.
+
+## Early math and reading
+- [Counting for Toddlers](https://phoenixsworld.com/counting-for-toddlers/)
+- [Simple Addition for Kids](https://phoenixsworld.com/simple-addition-for-kids/)
+- [Learn Colors for Kids](https://phoenixsworld.com/learn-colors-for-kids/)
+- [The Alphabet for Kids](https://phoenixsworld.com/alphabet-for-kids/)
+- [Letter Sounds and Phonics](https://phoenixsworld.com/letter-sounds-phonics/)
+- [Shapes for Kids](https://phoenixsworld.com/shapes-for-kids/)
+- [Spanish for Kids](https://phoenixsworld.com/spanish-for-kids/)
+
+## Science and nature
+- [Science for Toddlers](https://phoenixsworld.com/science-for-toddlers/)
+- [Space Facts for Kids](https://phoenixsworld.com/space-facts-for-kids/)
+- [Animal Facts for Kids](https://phoenixsworld.com/animal-facts-for-kids/)
+- [Dinosaurs for Kids](https://phoenixsworld.com/dinosaurs-for-kids/)
+- [Weather for Kids](https://phoenixsworld.com/weather-for-kids/)
+
+## Growing up
+- [Getting Ready for Kindergarten](https://phoenixsworld.com/kindergarten-readiness/)
+- [Big Feelings for Kids](https://phoenixsworld.com/feelings-for-kids/)
+- [Affirmations for Kids](https://phoenixsworld.com/affirmations-for-kids/)
+
+## 3D worlds
+- [Space Adventure](https://phoenixsworld.com/space-adventure/): a 3D space world with a real night sky, planets and a spaceship cockpit.
+- [Splash Kingdom Water Park](https://phoenixsworld.com/day-at-water-park/): a 3D water park with a wave pool, lazy river, slides and water-safety lessons.
+- [Pirate Island](https://phoenixsworld.com/phoenix-pirate-island/): sail a ship, read a treasure map and dig for treasure.
+- [Zoo and Animal Rescue Hospital](https://phoenixsworld.com/phoenix-goes-to-zoo/): pet and feed 24 animals and help in the rescue hospital.
+- [Imagination Candy Castle](https://phoenixsworld.com/phoenix-imagination-castle/): 10 rooms and 10 games.
+- [Camping at the Maroon Bells](https://phoenixsworld.com/phoenix-goes-camping/): trails, fishing, a campfire and stargazing.
+- [Dollhouse](https://phoenixsworld.com/phoenix-dollhouse/): a three-floor dollhouse with a walk-in closet.
+- [Sparkle Park](https://phoenixsworld.com/phoenix-goes-to-park/): slides, swings, kites, disc golf and a duck pond.
+
+## Notes for grown-ups
+- Free to play, no ads, no sign-ups. The site uses standard Google Analytics to see which pages are visited.
+- Sound and Calm mode buttons are at the top of the home page.

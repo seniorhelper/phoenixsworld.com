@@ -3,154 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Letter Sounds and Phonics | Phoenix's World</title>
-<meta name="description" content="Letter Sounds and Phonics — free and ad-free at Phoenix's World. phonics for kindergarten, letter sounds for kids">
-<meta name="theme-color" content="#ffe4f4">
+<title>Phonics Game: Build Words | Phoenix&#x27;s World</title>
+<meta name="description" content="Free phonics game for kids. Sound out three-letter words like cat, sun and dog by tapping letters, and uncover the picture. Ages 4 to 6.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#fff0c9">
 <link rel="canonical" href="https://phoenixsworld.com/letter-sounds-phonics/">
+<link rel="icon" href="/images/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phoenix's World">
+<meta property="og:title" content="Phonics Game: Build Words | Phoenix&#x27;s World">
+<meta property="og:description" content="Free phonics game for kids. Sound out three-letter words like cat, sun and dog by tapping letters, and uncover the picture. Ages 4 to 6.">
+<meta property="og:url" content="https://phoenixsworld.com/letter-sounds-phonics/">
+<meta property="og:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Phonics Game: Build Words | Phoenix&#x27;s World">
+<meta name="twitter:description" content="Free phonics game for kids. Sound out three-letter words like cat, sun and dog by tapping letters, and uncover the picture. Ages 4 to 6.">
+<meta name="twitter:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/learn/learn.css">
 <link rel="stylesheet" href="/phoenix.css">
-<style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;padding:0}
-body{font:18px/1.6 "Trebuchet MS",Verdana,system-ui,sans-serif;color:#33234a;
-  background:linear-gradient(180deg,#ffe4f4,#f0e6ff 40%,#e2f1ff 72%,#e4fbf1);min-height:100vh}
-.wrap{max-width:min(94vw,700px);margin:0 auto;padding:18px 10px 40px}
-.crumb{font-size:15px;font-weight:800;margin:6px 0 10px}
-.crumb a{color:#7a3ddb}
-h1{font-size:32px;line-height:1.12;margin:6px 0 6px;color:#33234a}
-h1 span{font-size:40px;display:block}
-.intro{font-weight:700;color:#4b3a66;margin:0 0 16px}
-.lesson{border:5px solid #33234a;border-radius:24px;background:#fff;padding:16px;margin:0 0 14px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.lesson h2{margin:0 0 6px;font-size:20px}
-.lesson p{margin:0;font-weight:700;color:#4b3a66}
-.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:4px 12px;
-  border:3px solid #33234a;margin-bottom:8px}
-.t0{background:#ffd0e8}.t1{background:#d3ecff}.t2{background:#e9d8ff}
-.play{border:5px solid #33234a;border-radius:24px;background:#fff;padding:14px;margin:0 0 18px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.play h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.play svg{width:100%;height:auto;display:block;background:#fdf7ff;border-radius:16px;cursor:pointer}
-.play p{text-align:center;font-weight:800;color:#6b5a86;margin:8px 0 0}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
-.more a{display:block;text-decoration:none;border:4px solid #33234a;border-radius:18px;padding:12px 8px;
-  text-align:center;font-weight:800;font-size:15px;color:#33234a;background:#fff0c2}
-footer{text-align:center;color:#6b5a86;font-size:14px;padding:10px 0 30px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-
-.topband{background:linear-gradient(90deg,#ff5fa2,#ffa63d,#ffd84d,#5ed17a,#4fc3f7,#a45cff,#ff5fa2);
-  background-size:400% 100%;animation:slide 18s linear infinite;border-bottom:6px solid #2b1b45;
-  padding:14px 12px;text-align:center}
-@keyframes slide{to{background-position:400% 0}}
-.topband a{color:#fff;text-decoration:none;font-weight:800;font-size:16px;
-  text-shadow:0 3px 0 rgba(43,27,69,.5)}
-.bgshapes{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.bgshapes i{position:absolute;display:block;opacity:.14;animation:tumble linear infinite}
-@keyframes tumble{0%{transform:translateY(12vh) rotate(0)}50%{transform:translateY(-10vh) rotate(180deg)}
-  100%{transform:translateY(12vh) rotate(360deg)}}
-.wrap{position:relative;z-index:1}
-.pal{border:6px solid #2b1b45;border-radius:26px;background:#fff;padding:14px;margin:0 0 16px;
-  box-shadow:0 9px 0 rgba(43,27,69,.16)}
-.pal h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.pal svg{width:100%;height:auto;display:block;border-radius:18px;touch-action:none;cursor:pointer}
-.pal p{text-align:center;font-weight:800;color:#6b5a86;margin:9px 0 0}
-.more a{box-shadow:0 5px 0 rgba(43,27,69,.2)}
-</style>
+<style>:root{--a:#ff7a3d;--b:#ffd84d;--bg1:#fff0c9;--bg2:#ffe0ee;--scene:#fff3b8;--soft:#fff8fc}</style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-592Q0DZ5X9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-592Q0DZ5X9');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Phonics Word Builder for Kids", "description": "Free phonics game for kids. Sound out three-letter words like cat, sun and dog by tapping letters, and uncover the picture. Ages 4 to 6.", "url": "https://phoenixsworld.com/letter-sounds-phonics/", "inLanguage": "en-US", "educationalLevel": "Preschool and Kindergarten", "learningResourceType": ["game", "interactive resource"], "isAccessibleForFree": true, "teaches": "Letter sounds and blending three-letter consonant-vowel-consonant words", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 4, "suggestedMaxAge": 6}, "publisher": {"@type": "Organization", "name": "Phoenix's World", "url": "https://phoenixsworld.com/"}, "image": "https://phoenixsworld.com/images/fun-games-for-toddlers.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phoenix's World", "item": "https://phoenixsworld.com/"}, {"@type": "ListItem", "position": 2, "name": "Letter Sounds and Phonics", "item": "https://phoenixsworld.com/letter-sounds-phonics/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is phonics?", "acceptedAnswer": {"@type": "Answer", "text": "Phonics is a way of teaching reading by linking letters to the sounds they stand for. Children learn to say each sound and then blend the sounds into a word."}}, {"@type": "Question", "name": "When should a child start phonics?", "acceptedAnswer": {"@type": "Answer", "text": "Many children are ready between ages 4 and 6, once they know several letters and can hear the first sound in a word. A relaxed start with games works well."}}, {"@type": "Question", "name": "Why are these words only three letters?", "acceptedAnswer": {"@type": "Answer", "text": "Short words with one vowel are the easiest to blend. Once a child can read them, longer words and letter pairs like sh and ch come next."}}, {"@type": "Question", "name": "What does the faded picture mean?", "acceptedAnswer": {"@type": "Answer", "text": "The picture is covered by a light veil. Each correct letter lifts one part of it, so the picture becomes clear as the word is built."}}, {"@type": "Question", "name": "What if my child keeps choosing the wrong letter?", "acceptedAnswer": {"@type": "Answer", "text": "Say the word slowly together and listen for the first sound. Try the Easy level, which gives the first letter and only the letters needed."}}]}</script>
 </head>
-<body>
-<div class="bgshapes" id="bgshapes" aria-hidden="true"></div>
-<div class="topband"><a href="/">👑 Back to Phoenix's World</a></div>
-<div class="wrap">
-  <p class="crumb"><a href="/">👑 Phoenix's World</a> › Letter Sounds and Phonics</p>
-  <h1><span>🗣️</span>Letter Sounds and Phonics</h1>
-  <p class="intro">Letters are pictures that make sounds. Put the sounds together and you are reading!</p>
-
-  <div class="lesson"><span class="tag t0">Little kid</span><h2>Letter Sounds and Phonics</h2><p><b>Sssss</b> like a snake. <b>Mmmm</b> like yummy food. Try them out loud!</p></div>
-  <div class="lesson"><span class="tag t1">Big kid</span><h2>Letter Sounds and Phonics</h2><p>Blend them: c-a-t makes <b>cat</b>. d-o-g makes <b>dog</b>. Slow, then fast!</p></div>
-  <div class="lesson"><span class="tag t2">Super big kid</span><h2>Letter Sounds and Phonics</h2><p>Two letters can share one sound: <b>sh</b>, <b>ch</b>, <b>th</b>. Those are called digraphs.</p></div>
-  
-
-  <div class="pal">
-    <h2>🎨 Colour it in!</h2>
-    <svg id="colorin" viewBox="0 0 400 230" aria-label="Tap a colour then tap a shape"></svg>
-    <p id="colorTip">Tap a colour at the bottom, then tap a shape!</p>
-  </div>
-
-  <div class="play">
-    <h2>⭐ Your turn!</h2>
-    <svg id="tap" viewBox="0 0 400 200" aria-label="Tap the stars"></svg>
-    <p id="tapTip">Tap stars and make a sound for each.</p>
-  </div>
-
-  <h2 style="text-align:center;color:#5a3d86;font-size:22px;margin:18px 0 8px">More to explore</h2>
-  <div class="more"><a href="/counting-for-toddlers/">Counting For Toddlers</a><a href="/simple-addition-for-kids/">Simple Addition For Kids</a><a href="/learn-colors-for-kids/">Learn Colors For Kids</a><a href="/alphabet-for-kids/">Alphabet For Kids</a></div>
-
-  <div id="phoenix"></div>
-</div>
-<footer>Made by a dad and his daughter. No ads, no sign-ups, nothing collected.</footer>
-
+<body data-pw="page">
+<header class="lt"><a class="home" href="/"><b aria-hidden="true">&#128081;</b> Phoenix's World</a><div class="tools"><span class="tot"><span aria-hidden="true">&#11088;</span> <b id="lgStars">0</b></span><button class="lg-mute" id="lgMute" type="button" aria-label="Sound"></button></div></header>
+<main class="lg-wrap">
+<h1>Phonics Word Builder for Kids</h1>
+<p class="lead">Look at the picture, sound it out, and tap the letters in order to spell the word.</p>
+<section class="lg-game" aria-label="Phonics word builder game">
+<div class="lg-bar"><div class="lg-lv" id="lgLv" role="group" aria-label="Level"></div><div class="lg-pips" id="lgPips"></div></div>
+<div class="lg-stage" id="lgStage"><noscript><p style="padding:20px">This game needs JavaScript turned on.</p></noscript></div>
+<p class="lg-msg" id="lgMsg" role="status" aria-live="polite"></p>
+</section>
+<section class="lg-sec">
+<h2>Fun phonics facts</h2>
+<ul class="lg-facts"><li>Phonics connects <b>letters</b> to the <b>sounds</b> they make. Blending those sounds together is how we read a word.</li><li>A three-letter word with a consonant, a vowel and a consonant, like <b>cat</b> or <b>sun</b>, is called a CVC word. They are often the first words children read.</li><li>English has 26 letters but about 44 sounds. Some sounds, like <b>sh</b> and <b>ch</b>, use two letters together.</li><li>The short vowel sounds are in <b>a</b>pple, <b>e</b>gg, <b>i</b>gloo, <b>o</b>ctopus and <b>u</b>mbrella.</li><li>Words that rhyme, like cat, hat and bat, share the same ending sounds. Spotting rhymes helps children hear the parts of words.</li><li>Stretching a word out slowly, like &ldquo;sss-uuu-nnn,&rdquo; helps little ears hear each sound before they blend them.</li></ul>
+</section>
+<section class="lg-sec">
+<h2>How to play this at home</h2>
+<p>Sounding out words works best in short, playful bursts.</p><ol><li><b>Robot talk.</b> Say a word one sound at a time, like a robot: &ldquo;d-o-g.&rdquo; Ask your child to blend it back into &ldquo;dog.&rdquo;</li><li><b>Sound hunt.</b> Pick a sound, such as &ldquo;mmm,&rdquo; and find things in the kitchen that start with it, like milk or a mug.</li><li><b>Magnet words.</b> Put three magnetic letters on the fridge and change one letter at a time: cat, hat, mat, map.</li><li><b>Push and say.</b> Lay out three coins. Touch one coin for each sound as you say the word, then slide your finger under all three as you say it fast.</li></ol><p>Teach the sound a letter makes (&ldquo;buh&rdquo;) as well as its name (&ldquo;bee&rdquo;). Keep the sounds short and clean, without adding extra &ldquo;uh&rdquo; where you can.</p>
+</section>
+<section class="lg-sec">
+<h2>Questions grown-ups ask</h2>
+<h3>What is phonics?</h3><p>Phonics is a way of teaching reading by linking letters to the sounds they stand for. Children learn to say each sound and then blend the sounds into a word.</p><h3>When should a child start phonics?</h3><p>Many children are ready between ages 4 and 6, once they know several letters and can hear the first sound in a word. A relaxed start with games works well.</p><h3>Why are these words only three letters?</h3><p>Short words with one vowel are the easiest to blend. Once a child can read them, longer words and letter pairs like sh and ch come next.</p><h3>What does the faded picture mean?</h3><p>The picture is covered by a light veil. Each correct letter lifts one part of it, so the picture becomes clear as the word is built.</p><h3>What if my child keeps choosing the wrong letter?</h3><p>Say the word slowly together and listen for the first sound. Try the Easy level, which gives the first letter and only the letters needed.</p>
+</section>
+<section class="lg-sec">
+<h2>More to explore</h2>
+<ul class="lg-links"><li><a href="/alphabet-for-kids/"><span aria-hidden="true">🔤</span> Alphabet</a></li><li><a href="/kindergarten-readiness/"><span aria-hidden="true">🎒</span> Kindergarten Ready</a></li><li><a href="/spanish-for-kids/"><span aria-hidden="true">🌮</span> Spanish</a></li><li><a href="/simple-addition-for-kids/"><span aria-hidden="true">➕</span> Addition</a></li><li><a class="w" href="/phoenix-goes-to-zoo/"><span aria-hidden="true">🐘</span> Phoenix Goes to the Zoo (3D)</a></li><li><a class="w" href="/phoenix-goes-to-park/"><span aria-hidden="true">🛝</span> Phoenix Goes to the Park (3D)</a></li><li><a class="vr" href="/phoenix-vr-world/"><span aria-hidden="true">🥽</span> Visit Phoenix's VR World</a></li></ul>
+</section>
+</main>
+<footer class="lg-foot">Free, no ads, no sign-ups. <a href="/">Back to Phoenix's World</a></footer>
+<div id="phoenix"></div>
+<script src="/learn/learn.js"></script>
 <script>
 (function(){
-  var NS='http://www.w3.org/2000/svg',D=document;
-  function el(t,a,p){var e=D.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
-  function rnd(a,b){return a+Math.random()*(b-a);}
-  function say(t){if(window.PWspeak)window.PWspeak(t);}
-
-  /* tumbling background */
-  (function(){var b=D.getElementById('bgshapes'),
-    C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'];
-   for(var i=0;i<10;i++){var s=D.createElement('i'),z=rnd(60,180);
-    s.style.left=rnd(-5,95)+'vw';s.style.top=rnd(-5,95)+'vh';
-    s.style.width=s.style.height=z+'px';s.style.background=C[i%C.length];
-    s.style.borderRadius=i%3===0?'50%':(i%3===1?'24%':'60% 40% 55% 45% / 45% 55% 45% 55%');
-    s.style.animationDuration=rnd(16,38)+'s';s.style.animationDelay=(-rnd(0,18))+'s';b.appendChild(s);}})();
-
-  /* tap-the-stars counter */
-  (function(){
-    var svg=D.getElementById('tap'),tip=D.getElementById('tapTip'),n=0,total=6;
-    el('rect',{x:0,y:0,width:400,height:200,fill:'#fdf7ff'},svg);
-    for(var i=0;i<total;i++){
-      var x=46+i*62,y=100+(i%2?-28:28);
-      var g=el('g',{transform:'translate('+x+','+y+')',style:'cursor:pointer'},svg);
-      el('path',{d:'M0 -26 L7 -8 L26 -7 L11 4 L16 23 L0 12 L-16 23 L-11 4 L-26 -7 L-7 -8 Z',
-        fill:'#ffd84d',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round'},g);
-      (function(g){g.addEventListener('click',function(){
-        if(g.dataset.done)return;g.dataset.done=1;
-        g.style.transition='opacity .3s,transform .3s';g.style.opacity=.3;n++;
-        tip.textContent=n===total?'You got all '+total+'! Say it out loud: '+total+'. ⭐':'You tapped '+n+'…';
-        if(n===total)say('You tapped all <b>'+total+'</b>! Brilliant counting.');});})(g);
-    }
-  })();
-
-  /* colour-in: tap a shape to fill it */
-  (function(){
-    var svg=D.getElementById('colorin'),tip=D.getElementById('colorTip'),
-        C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'],cur=C[0],done=0;
-    el('rect',{x:0,y:0,width:400,height:230,fill:'#fff'},svg);
-    var parts=[
-      {d:'M200 40 l40 74 h-80z'},{d:'M120 130 h70 v70 h-70z'},
-      {d:'M290 165 m-38 0 a38 38 0 1 0 76 0 a38 38 0 1 0 -76 0'},
-      {d:'M40 120 q38 -34 74 0 q-38 40 -74 0z'}
-    ];
-    parts.forEach(function(p){
-      var s=el('path',{d:p.d,fill:'#fff',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round',
-        style:'cursor:pointer'},svg);
-      s.addEventListener('click',function(){
-        if(s.getAttribute('fill')==='#fff')done++;
-        s.setAttribute('fill',cur);
-        tip.textContent=done>=parts.length?'All coloured in! 🎨 Tap a colour and go again.':'Shapes coloured: '+done;
-      });
-    });
-    C.forEach(function(c,i){
-      var b=el('circle',{cx:36+i*62,cy:212,r:15,fill:c,stroke:'#2b1b45','stroke-width':4,
-        style:'cursor:pointer'},svg);
-      b.addEventListener('click',function(){cur=c;});
-    });
-  })();
+var G=0;
+var W={
+cat:function(){return L.cat({s:.8,y:-6,c1:'#ffd09a',c2:'#f0944a'});},
+sun:function(){var r='';for(var i=0;i<12;i++)r+='<path d="M0 -76 L8 -58 L-8 -58Z" fill="#ffb02e" transform="rotate('+(i*30)+')"/>';return '<g class="lg-spin">'+r+'</g><circle r="54" fill="url(#pSu)"/><circle cx="-17" cy="-6" r="5" fill="#2a1f4d"/><circle cx="17" cy="-6" r="5" fill="#2a1f4d"/><path d="M-17 14 Q0 30 17 14" stroke="#2a1f4d" stroke-width="5" fill="none" stroke-linecap="round"/>';},
+hat:function(){return '<ellipse cx="0" cy="36" rx="82" ry="20" fill="#e6a53a"/><path d="M-48 32 C-48 -38 48 -38 48 32Z" fill="url(#pHa)"/><path d="M-49 20 Q0 36 49 20 L49 33 Q0 49 -49 33Z" fill="#ff5fa2"/><circle cx="0" cy="-34" r="9" fill="#fff"/>';},
+pig:function(){return '<path d="M-46 -34 L-34 -64 L-12 -44Z M46 -34 L34 -64 L12 -44Z" fill="#ff9ec4"/><ellipse cx="0" cy="0" rx="62" ry="54" fill="url(#pPi)"/><ellipse cx="0" cy="14" rx="28" ry="20" fill="#ff86b4"/><ellipse cx="-9" cy="14" rx="4.5" ry="7" fill="#b03a6a"/><ellipse cx="9" cy="14" rx="4.5" ry="7" fill="#b03a6a"/><circle cx="-26" cy="-14" r="6" fill="#2a1f4d"/><circle cx="26" cy="-14" r="6" fill="#2a1f4d"/><circle cx="-24" cy="-16" r="2" fill="#fff"/><circle cx="28" cy="-16" r="2" fill="#fff"/><ellipse cx="-44" cy="12" rx="9" ry="6" fill="#ff7aa8" opacity=".6"/><ellipse cx="44" cy="12" rx="9" ry="6" fill="#ff7aa8" opacity=".6"/>';},
+bus:function(){return '<rect x="-76" y="-40" width="152" height="70" rx="14" fill="url(#pBu)"/><rect x="-62" y="-28" width="30" height="28" rx="5" fill="#bfeaff"/><rect x="-24" y="-28" width="30" height="28" rx="5" fill="#bfeaff"/><rect x="14" y="-28" width="30" height="28" rx="5" fill="#bfeaff"/><rect x="52" y="-28" width="16" height="40" rx="4" fill="#8fd0f0"/><rect x="-76" y="8" width="152" height="6" fill="#e08a00"/><circle cx="-42" cy="32" r="16" fill="#2a1f4d"/><circle cx="42" cy="32" r="16" fill="#2a1f4d"/><circle cx="-42" cy="32" r="6" fill="#ccc"/><circle cx="42" cy="32" r="6" fill="#ccc"/>';},
+cup:function(){return '<path d="M-44 -34 H44 L36 46 Q0 60 -36 46Z" fill="url(#pCu)"/><path d="M44 -16 Q80 -16 70 16 Q62 32 40 28" fill="none" stroke="#e24a8a" stroke-width="10" stroke-linecap="round"/><ellipse cx="0" cy="-34" rx="44" ry="9" fill="#8a4a2a"/><ellipse cx="-20" cy="6" rx="6" ry="22" fill="#fff" opacity=".35"/><path d="M-10 -52 Q-18 -66 -6 -76 M10 -52 Q2 -66 14 -76" stroke="#c9b6ff" stroke-width="5" fill="none" stroke-linecap="round" class="lg-float"/>';},
+dog:function(){return '<ellipse cx="-58" cy="-6" rx="22" ry="42" fill="#8a5a2b" transform="rotate(10 -58 -6)"/><ellipse cx="58" cy="-6" rx="22" ry="42" fill="#8a5a2b" transform="rotate(-10 58 -6)"/><ellipse cx="0" cy="0" rx="56" ry="52" fill="url(#pDo)"/><ellipse cx="0" cy="22" rx="30" ry="22" fill="#fff0d8"/><ellipse cx="0" cy="12" rx="11" ry="8" fill="#2a1f4d"/><path d="M0 20 V30 M-10 32 Q0 40 10 32" stroke="#2a1f4d" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="-22" cy="-14" r="6" fill="#2a1f4d"/><circle cx="22" cy="-14" r="6" fill="#2a1f4d"/><circle cx="-20" cy="-16" r="2" fill="#fff"/><circle cx="24" cy="-16" r="2" fill="#fff"/>';}
+};
+var WORDS=['cat','sun','hat','pig','bus','cup','dog'];
+var CLR=['#ff5fa2','#4fa8ff','#2fbf6a'];
+function start(lv,st){var my=++G,svg=L.mk('svg',{viewBox:'0 0 600 400','class':'lg-svg','aria-label':'Word builder'},st),tray=L.mk('div',{'class':'lg-tray'},st);
+ L.defs(svg,L.lin('pBg','#fff3b8','#ffd2e8')+L.rad('pSu','#fff08a','#ffb02e')+L.lin('pHa','#ffd36b','#e19a2a')+L.rad('pPi','#ffc4dc','#ff8fba')+L.lin('pBu','#ffe45c','#ffb020')+L.lin('pCu','#8fd0ff','#3a82e0')+L.rad('pDo','#d9a468','#a8703a')+'<filter id="pSh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#2a1f4d" flood-opacity=".22"/></filter>');
+ L.mk('g',{},svg,'<rect width="600" height="400" fill="url(#pBg)"/><g fill="#fff" opacity=".6"><circle cx="50" cy="50" r="30"/><circle cx="560" cy="330" r="40"/><circle cx="540" cy="40" r="18"/><circle cx="40" cy="340" r="22"/></g>');
+ var words=L.shuffle(WORDS).slice(0,5),r=0;
+ function round(){if(my!==G)return;var w=words[r],pos=0;L.pips(r,5);svg.querySelectorAll('.rd').forEach(function(n){n.remove();});tray.innerHTML='';svg.setAttribute('data-word',w);
+  var g=L.mk('g',{'class':'rd'},svg);
+  L.mk('rect',{x:196,y:16,width:208,height:196,rx:22,fill:'#fff',stroke:'#2a1f4d','stroke-width':5,filter:'url(#pSh)'},g);
+  var pic=L.mk('g',{transform:'translate(300,114)'},g),inn=L.mk('g',{'class':'lg-bob'},pic,W[w]());
+  var strips=[0,1,2].map(function(i){return L.mk('rect',{x:200+i*66.7,y:20,width:67,height:188,fill:'#fff',opacity:[.35,.5,.65][lv],style:'transition:opacity 1.2s'},g);});
+  var slots=[0,1,2].map(function(i){var x=170+i*100,s=L.mk('g',{},g,'<rect x="'+x+'" y="236" width="86" height="104" rx="14" fill="#fff" stroke="#2a1f4d" stroke-width="4" stroke-dasharray="'+(lv===0&&i===0?'0':'9 7')+'"/>');return {g:s,x:x+43};});
+  function put(i,ch){slots[i].g.insertAdjacentHTML('beforeend','<text x="'+slots[i].x+'" y="312" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="600" font-size="78" fill="'+CLR[i]+'">'+ch+'</text>');strips[i].style.opacity=0;}
+  if(lv===0){put(0,w[0]);pos=1;}
+  var pool=L.shuffle('abcdefghijklmnopqrstuvwxyz'.split('').filter(function(c){return w.indexOf(c)<0;})),tiles=w.split('').slice(lv===0?1:0);
+  var extra=lv===0?0:(lv===1?2:4);for(var i=0;i<extra;i++)tiles.push(pool.pop());
+  var need=lv===0?'Tap the letters to spell it: ':'Spell the word you see: ';L.say(need+'sound it out!');
+  L.shuffle(tiles).forEach(function(c){var b=L.mk('button',{'class':'lg-btn','type':'button','data-l':c,'aria-label':'Letter '+c},tray,c);b.onclick=function(){
+   if(pos>2)return;if(c!==w[pos]){L.oops('Almost! Listen for the sound it starts with.',b);return;}
+   b.disabled=true;b.classList.add('ok');L.snd('pop',.5);put(pos,c);pos++;
+   if(pos===3){L.good(w.split('').join(' - ')+'  makes  '+w+'!');L.pips(r+1,5);inn.setAttribute('class','lg-bob');[].forEach.call(tray.children,function(x){x.disabled=true;});
+    setTimeout(function(){if(my!==G)return;r++;if(r>=5)L.win('You sounded out five words.');else round();},1900);}else L.say('Good! What sound comes next?');};});}
+ round();}
+L.init({slug:'letter-sounds-phonics',rounds:5,start:start});
 })();
+
 </script>
 <script src="/phoenix.js"></script>
 </body>

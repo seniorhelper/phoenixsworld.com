@@ -3,154 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shapes for Kids | Phoenix's World</title>
-<meta name="description" content="Shapes for Kids — free and ad-free at Phoenix's World. shapes for kids, learning shapes toddlers">
-<meta name="theme-color" content="#ffe4f4">
+<title>Shapes Game for Kids: Build a Rocket | Phoenix&#x27;s World</title>
+<meta name="description" content="Free shapes game for kids. Drag triangles, squares and circles to build a rocket, a house and a castle. Fun shape practice for ages 3 to 6.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#e6e0ff">
 <link rel="canonical" href="https://phoenixsworld.com/shapes-for-kids/">
+<link rel="icon" href="/images/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Phoenix's World">
+<meta property="og:title" content="Shapes Game for Kids: Build a Rocket | Phoenix&#x27;s World">
+<meta property="og:description" content="Free shapes game for kids. Drag triangles, squares and circles to build a rocket, a house and a castle. Fun shape practice for ages 3 to 6.">
+<meta property="og:url" content="https://phoenixsworld.com/shapes-for-kids/">
+<meta property="og:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shapes Game for Kids: Build a Rocket | Phoenix&#x27;s World">
+<meta name="twitter:description" content="Free shapes game for kids. Drag triangles, squares and circles to build a rocket, a house and a castle. Fun shape practice for ages 3 to 6.">
+<meta name="twitter:image" content="https://phoenixsworld.com/images/fun-games-for-toddlers.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/learn/learn.css">
 <link rel="stylesheet" href="/phoenix.css">
-<style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;padding:0}
-body{font:18px/1.6 "Trebuchet MS",Verdana,system-ui,sans-serif;color:#33234a;
-  background:linear-gradient(180deg,#ffe4f4,#f0e6ff 40%,#e2f1ff 72%,#e4fbf1);min-height:100vh}
-.wrap{max-width:min(94vw,700px);margin:0 auto;padding:18px 10px 40px}
-.crumb{font-size:15px;font-weight:800;margin:6px 0 10px}
-.crumb a{color:#7a3ddb}
-h1{font-size:32px;line-height:1.12;margin:6px 0 6px;color:#33234a}
-h1 span{font-size:40px;display:block}
-.intro{font-weight:700;color:#4b3a66;margin:0 0 16px}
-.lesson{border:5px solid #33234a;border-radius:24px;background:#fff;padding:16px;margin:0 0 14px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.lesson h2{margin:0 0 6px;font-size:20px}
-.lesson p{margin:0;font-weight:700;color:#4b3a66}
-.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:4px 12px;
-  border:3px solid #33234a;margin-bottom:8px}
-.t0{background:#ffd0e8}.t1{background:#d3ecff}.t2{background:#e9d8ff}
-.play{border:5px solid #33234a;border-radius:24px;background:#fff;padding:14px;margin:0 0 18px;
-  box-shadow:0 8px 0 rgba(51,35,74,.15)}
-.play h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.play svg{width:100%;height:auto;display:block;background:#fdf7ff;border-radius:16px;cursor:pointer}
-.play p{text-align:center;font-weight:800;color:#6b5a86;margin:8px 0 0}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
-.more a{display:block;text-decoration:none;border:4px solid #33234a;border-radius:18px;padding:12px 8px;
-  text-align:center;font-weight:800;font-size:15px;color:#33234a;background:#fff0c2}
-footer{text-align:center;color:#6b5a86;font-size:14px;padding:10px 0 30px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-
-.topband{background:linear-gradient(90deg,#ff5fa2,#ffa63d,#ffd84d,#5ed17a,#4fc3f7,#a45cff,#ff5fa2);
-  background-size:400% 100%;animation:slide 18s linear infinite;border-bottom:6px solid #2b1b45;
-  padding:14px 12px;text-align:center}
-@keyframes slide{to{background-position:400% 0}}
-.topband a{color:#fff;text-decoration:none;font-weight:800;font-size:16px;
-  text-shadow:0 3px 0 rgba(43,27,69,.5)}
-.bgshapes{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.bgshapes i{position:absolute;display:block;opacity:.14;animation:tumble linear infinite}
-@keyframes tumble{0%{transform:translateY(12vh) rotate(0)}50%{transform:translateY(-10vh) rotate(180deg)}
-  100%{transform:translateY(12vh) rotate(360deg)}}
-.wrap{position:relative;z-index:1}
-.pal{border:6px solid #2b1b45;border-radius:26px;background:#fff;padding:14px;margin:0 0 16px;
-  box-shadow:0 9px 0 rgba(43,27,69,.16)}
-.pal h2{margin:2px 0 8px;font-size:20px;text-align:center}
-.pal svg{width:100%;height:auto;display:block;border-radius:18px;touch-action:none;cursor:pointer}
-.pal p{text-align:center;font-weight:800;color:#6b5a86;margin:9px 0 0}
-.more a{box-shadow:0 5px 0 rgba(43,27,69,.2)}
-</style>
+<style>:root{--a:#6c4be0;--b:#ffd84d;--bg1:#e6e0ff;--bg2:#ffe9f3;--scene:#2c2a6b;--soft:#fff8fc}</style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-592Q0DZ5X9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-592Q0DZ5X9');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Build It! A Shapes Game for Kids", "description": "Free shapes game for kids. Drag triangles, squares and circles to build a rocket, a house and a castle. Fun shape practice for ages 3 to 6.", "url": "https://phoenixsworld.com/shapes-for-kids/", "inLanguage": "en-US", "educationalLevel": "Preschool", "learningResourceType": ["game", "interactive resource"], "isAccessibleForFree": true, "teaches": "Naming and matching basic shapes: circle, square, rectangle, triangle, half circle and star", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 3, "suggestedMaxAge": 6}, "publisher": {"@type": "Organization", "name": "Phoenix's World", "url": "https://phoenixsworld.com/"}, "image": "https://phoenixsworld.com/images/fun-games-for-toddlers.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phoenix's World", "item": "https://phoenixsworld.com/"}, {"@type": "ListItem", "position": 2, "name": "Shapes for Kids", "item": "https://phoenixsworld.com/shapes-for-kids/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which shapes should my child know before kindergarten?", "acceptedAnswer": {"@type": "Answer", "text": "Most kindergarten lists include circle, square, triangle and rectangle. Many also add oval, star, heart and diamond. Knowing a few well is better than knowing many a little."}}, {"@type": "Question", "name": "Why does my child call a rectangle a square?", "acceptedAnswer": {"@type": "Answer", "text": "This is very common. Squares and rectangles look alike. Point out that a square has four equal sides, while a rectangle has two longer sides and two shorter ones."}}, {"@type": "Question", "name": "What if the shape is turned a different way?", "acceptedAnswer": {"@type": "Answer", "text": "A triangle is still a triangle when it points sideways or down. Turning pieces around in the rocket fins is good practice for seeing that."}}, {"@type": "Question", "name": "How does this game help?", "acceptedAnswer": {"@type": "Answer", "text": "Each piece must go in a spot with the same shape. Choosing, dragging and checking builds shape names and the habit of looking closely at edges and corners."}}, {"@type": "Question", "name": "Can my child play without dragging?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tap a piece, then tap its dotted spot. You can also use the Tab and Enter keys."}}]}</script>
 </head>
-<body>
-<div class="bgshapes" id="bgshapes" aria-hidden="true"></div>
-<div class="topband"><a href="/">👑 Back to Phoenix's World</a></div>
-<div class="wrap">
-  <p class="crumb"><a href="/">👑 Phoenix's World</a> › Shapes for Kids</p>
-  <h1><span>🔺</span>Shapes for Kids</h1>
-  <p class="intro">Shapes are everywhere once you start looking for them.</p>
-
-  <div class="lesson"><span class="tag t0">Little kid</span><h2>Shapes for Kids</h2><p>A <b>circle</b> is round like a ball. A <b>square</b> has 4 flat sides.</p></div>
-  <div class="lesson"><span class="tag t1">Big kid</span><h2>Shapes for Kids</h2><p>A triangle has <b>3</b> sides. A square has <b>4</b>. A hexagon has <b>6</b>, like a honeycomb.</p></div>
-  <div class="lesson"><span class="tag t2">Super big kid</span><h2>Shapes for Kids</h2><p>A square is a rectangle where every side is the same length. All squares are rectangles!</p></div>
-  
-
-  <div class="pal">
-    <h2>🎨 Colour it in!</h2>
-    <svg id="colorin" viewBox="0 0 400 230" aria-label="Tap a colour then tap a shape"></svg>
-    <p id="colorTip">Tap a colour at the bottom, then tap a shape!</p>
-  </div>
-
-  <div class="play">
-    <h2>⭐ Your turn!</h2>
-    <svg id="tap" viewBox="0 0 400 200" aria-label="Tap the stars"></svg>
-    <p id="tapTip">Tap stars and find that many shapes in your room.</p>
-  </div>
-
-  <h2 style="text-align:center;color:#5a3d86;font-size:22px;margin:18px 0 8px">More to explore</h2>
-  <div class="more"><a href="/counting-for-toddlers/">Counting For Toddlers</a><a href="/simple-addition-for-kids/">Simple Addition For Kids</a><a href="/learn-colors-for-kids/">Learn Colors For Kids</a><a href="/alphabet-for-kids/">Alphabet For Kids</a></div>
-
-  <div id="phoenix"></div>
-</div>
-<footer>Made by a dad and his daughter. No ads, no sign-ups, nothing collected.</footer>
-
+<body data-pw="page">
+<header class="lt"><a class="home" href="/"><b aria-hidden="true">&#128081;</b> Phoenix's World</a><div class="tools"><span class="tot"><span aria-hidden="true">&#11088;</span> <b id="lgStars">0</b></span><button class="lg-mute" id="lgMute" type="button" aria-label="Sound"></button></div></header>
+<main class="lg-wrap">
+<h1>Build It! A Shapes Game for Kids</h1>
+<p class="lead">Drag each shape to its dotted spot and build a rocket, a house, then a castle.</p>
+<section class="lg-game" aria-label="Shape builder game">
+<div class="lg-bar"><div class="lg-lv" id="lgLv" role="group" aria-label="Level"></div><div class="lg-pips" id="lgPips"></div></div>
+<div class="lg-stage" id="lgStage"><noscript><p style="padding:20px">This game needs JavaScript turned on.</p></noscript></div>
+<p class="lg-msg" id="lgMsg" role="status" aria-live="polite"></p>
+</section>
+<section class="lg-sec">
+<h2>Fun shape facts</h2>
+<ul class="lg-facts"><li>A <b>triangle</b> has 3 sides and 3 corners. A <b>square</b> has 4 sides that are all the same length.</li><li>A <b>rectangle</b> also has 4 sides and 4 corners, but its sides come in two lengths. Every square is a special kind of rectangle.</li><li>A <b>circle</b> has no corners and no straight sides. Every point on its edge is the same distance from the middle.</li><li>Triangles are strong shapes. That is why you see them in bridges, roof frames and the sides of many cranes.</li><li>Wheels are circles because a circle rolls smoothly. A square wheel would bump all the way.</li><li>A <b>half circle</b> is a circle cut straight across the middle. Arched doorways and rainbows look like half circles.</li></ul>
+</section>
+<section class="lg-sec">
+<h2>How to play this at home</h2>
+<p>Shapes are everywhere, so practice is easy at home.</p><ol><li><b>Shape walk.</b> Walk around a room and call out shapes you spot. A plate is a circle. A window may be a rectangle. A slice of pizza is a triangle.</li><li><b>Build with snacks.</b> Use crackers, cheese cubes and sliced fruit to make a picture. Name each shape before the snack is eaten.</li><li><b>Paper cut-outs.</b> Cut a few shapes from colored paper and glue them into a robot, boat or animal. Count the sides together.</li><li><b>Tape shapes.</b> Make big shapes on the floor with masking tape and have your child hop from a triangle to a square to a circle.</li></ol><p>When a shape is hard to name, let your child trace its edge with a finger and count the corners out loud.</p>
+</section>
+<section class="lg-sec">
+<h2>Questions grown-ups ask</h2>
+<h3>Which shapes should my child know before kindergarten?</h3><p>Most kindergarten lists include circle, square, triangle and rectangle. Many also add oval, star, heart and diamond. Knowing a few well is better than knowing many a little.</p><h3>Why does my child call a rectangle a square?</h3><p>This is very common. Squares and rectangles look alike. Point out that a square has four equal sides, while a rectangle has two longer sides and two shorter ones.</p><h3>What if the shape is turned a different way?</h3><p>A triangle is still a triangle when it points sideways or down. Turning pieces around in the rocket fins is good practice for seeing that.</p><h3>How does this game help?</h3><p>Each piece must go in a spot with the same shape. Choosing, dragging and checking builds shape names and the habit of looking closely at edges and corners.</p><h3>Can my child play without dragging?</h3><p>Yes. Tap a piece, then tap its dotted spot. You can also use the Tab and Enter keys.</p>
+</section>
+<section class="lg-sec">
+<h2>More to explore</h2>
+<ul class="lg-links"><li><a href="/learn-colors-for-kids/"><span aria-hidden="true">🎨</span> Colors</a></li><li><a href="/counting-for-toddlers/"><span aria-hidden="true">🔢</span> Counting</a></li><li><a href="/kindergarten-readiness/"><span aria-hidden="true">🎒</span> Kindergarten Ready</a></li><li><a href="/science-for-toddlers/"><span aria-hidden="true">🔬</span> Science</a></li><li><a class="w" href="/phoenix-imagination-castle/"><span aria-hidden="true">🏰</span> Imagination Castle (3D)</a></li><li><a class="w" href="/space-adventure/"><span aria-hidden="true">🪐</span> Space Adventure (3D)</a></li><li><a class="vr" href="/phoenix-vr-world/"><span aria-hidden="true">🥽</span> Visit Phoenix's VR World</a></li></ul>
+</section>
+</main>
+<footer class="lg-foot">Free, no ads, no sign-ups. <a href="/">Back to Phoenix's World</a></footer>
+<div id="phoenix"></div>
+<script src="/learn/learn.js"></script>
 <script>
 (function(){
-  var NS='http://www.w3.org/2000/svg',D=document;
-  function el(t,a,p){var e=D.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
-  function rnd(a,b){return a+Math.random()*(b-a);}
-  function say(t){if(window.PWspeak)window.PWspeak(t);}
-
-  /* tumbling background */
-  (function(){var b=D.getElementById('bgshapes'),
-    C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'];
-   for(var i=0;i<10;i++){var s=D.createElement('i'),z=rnd(60,180);
-    s.style.left=rnd(-5,95)+'vw';s.style.top=rnd(-5,95)+'vh';
-    s.style.width=s.style.height=z+'px';s.style.background=C[i%C.length];
-    s.style.borderRadius=i%3===0?'50%':(i%3===1?'24%':'60% 40% 55% 45% / 45% 55% 45% 55%');
-    s.style.animationDuration=rnd(16,38)+'s';s.style.animationDelay=(-rnd(0,18))+'s';b.appendChild(s);}})();
-
-  /* tap-the-stars counter */
-  (function(){
-    var svg=D.getElementById('tap'),tip=D.getElementById('tapTip'),n=0,total=6;
-    el('rect',{x:0,y:0,width:400,height:200,fill:'#fdf7ff'},svg);
-    for(var i=0;i<total;i++){
-      var x=46+i*62,y=100+(i%2?-28:28);
-      var g=el('g',{transform:'translate('+x+','+y+')',style:'cursor:pointer'},svg);
-      el('path',{d:'M0 -26 L7 -8 L26 -7 L11 4 L16 23 L0 12 L-16 23 L-11 4 L-26 -7 L-7 -8 Z',
-        fill:'#ffd84d',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round'},g);
-      (function(g){g.addEventListener('click',function(){
-        if(g.dataset.done)return;g.dataset.done=1;
-        g.style.transition='opacity .3s,transform .3s';g.style.opacity=.3;n++;
-        tip.textContent=n===total?'You got all '+total+'! Say it out loud: '+total+'. ⭐':'You tapped '+n+'…';
-        if(n===total)say('You tapped all <b>'+total+'</b>! Brilliant counting.');});})(g);
-    }
-  })();
-
-  /* colour-in: tap a shape to fill it */
-  (function(){
-    var svg=D.getElementById('colorin'),tip=D.getElementById('colorTip'),
-        C=['#ff5fa2','#ffd84d','#4fc3f7','#5ed17a','#a45cff','#ffa63d'],cur=C[0],done=0;
-    el('rect',{x:0,y:0,width:400,height:230,fill:'#fff'},svg);
-    var parts=[
-      {d:'M200 40 l40 74 h-80z'},{d:'M120 130 h70 v70 h-70z'},
-      {d:'M290 165 m-38 0 a38 38 0 1 0 76 0 a38 38 0 1 0 -76 0'},
-      {d:'M40 120 q38 -34 74 0 q-38 40 -74 0z'}
-    ];
-    parts.forEach(function(p){
-      var s=el('path',{d:p.d,fill:'#fff',stroke:'#2b1b45','stroke-width':5,'stroke-linejoin':'round',
-        style:'cursor:pointer'},svg);
-      s.addEventListener('click',function(){
-        if(s.getAttribute('fill')==='#fff')done++;
-        s.setAttribute('fill',cur);
-        tip.textContent=done>=parts.length?'All coloured in! 🎨 Tap a colour and go again.':'Shapes coloured: '+done;
-      });
-    });
-    C.forEach(function(c,i){
-      var b=el('circle',{cx:36+i*62,cy:212,r:15,fill:c,stroke:'#2b1b45','stroke-width':4,
-        style:'cursor:pointer'},svg);
-      b.addEventListener('click',function(){cur=c;});
-    });
-  })();
+var G=0;
+function shp(k,w,h,f,st){var a='fill="'+f+'" stroke="'+(st||'#2a1f4d')+'" stroke-width="4" stroke-linejoin="round"';
+ if(k==='triangle')return '<path d="M0 '+(-h/2)+' L'+(w/2)+' '+(h/2)+' L'+(-w/2)+' '+(h/2)+'Z" '+a+'/>';
+ if(k==='circle')return '<ellipse rx="'+(w/2)+'" ry="'+(h/2)+'" '+a+'/>';
+ if(k==='half circle')return '<path d="M'+(-w/2)+' '+(h/2)+' A'+(w/2)+' '+h+' 0 0 1 '+(w/2)+' '+(h/2)+'Z" '+a+'/>';
+ if(k==='star')return '<path transform="scale('+(w/44)+')" d="'+L.STAR+'" '+a+'/>';
+ return '<rect x="'+(-w/2)+'" y="'+(-h/2)+'" width="'+w+'" height="'+h+'" rx="5" '+a+'/>';}
+function gh(k,w,h){return shp(k,w,h,'rgba(255,255,255,.55)','#7a5cc0').replace('stroke-width="4"','stroke-width="3.5" stroke-dasharray="9 7"');}
+function shine(k,w,h){return k==='circle'?'<ellipse cx="'+(-w*.18)+'" cy="'+(-h*.2)+'" rx="'+(w*.16)+'" ry="'+(h*.1)+'" fill="#fff" opacity=".5"/>':'';}
+function S(k,x,y,w,h,col,name,say){var f='url(#'+col+')';return {k:k,x:x,y:y,w:w,h:h,name:name,say:say,ghost:gh(k,w,h),art:shp(k,w,h,f)+shine(k,w,h)};}
+var B={
+ rocket:{title:'rocket',sky:['#1b1f5e','#5b3fa8'],s:[S('triangle',300,86,90,76,'sR','nose','A triangle makes the nose cone!'),S('rectangle',300,188,90,128,'sB','body','A rectangle makes the rocket body!'),S('circle',300,176,44,44,'sY','window','A circle makes the window!'),S('triangle',236,226,52,60,'sP','left fin','A triangle for a fin!'),S('triangle',364,226,52,60,'sP','right fin','Another triangle fin!')]},
+ house:{title:'house',sky:['#8fd6ff','#e6f7ff'],s:[S('square',300,200,150,130,'sY','wall','A square makes the wall!'),S('triangle',300,100,190,76,'sR','roof','A triangle makes the roof!'),S('rectangle',300,226,40,76,'sB','door','A rectangle makes the door!'),S('square',252,184,36,36,'sG','window','A square window!'),S('square',348,184,36,36,'sG','window','Another square window!'),S('rectangle',366,86,26,54,'sP','chimney','A rectangle chimney!')]},
+ castle:{title:'castle',sky:['#ffb36b','#ffe7a8'],s:[S('rectangle',300,200,130,120,'sY','keep','A rectangle for the castle wall!'),S('rectangle',206,184,50,150,'sB','left tower','A tall rectangle tower!'),S('rectangle',394,184,50,150,'sB','right tower','Another tall tower!'),S('triangle',206,92,62,48,'sR','left roof','A triangle roof!'),S('triangle',394,92,62,48,'sR','right roof','A triangle roof!'),S('half circle',300,252,52,40,'sP','gate','A half circle makes the gate!'),S('circle',300,176,30,30,'sG','window','A circle window!'),S('star',300,108,44,44,'sS','flag','A star flag on top!')]}};
+function start(lv,st){var my=++G,b=B[['rocket','house','castle'][lv]],svg=L.mk('svg',{viewBox:'0 0 600 470','class':'lg-svg lg-dnd','aria-label':'Build a '+b.title},st);
+ L.defs(svg,L.lin('sky',b.sky[0],b.sky[1])+L.lin('sR','#ff8a8a','#e0364a')+L.lin('sB','#8fd0ff','#2b7fe0')+L.lin('sY','#fff08a','#ffb82e')+L.lin('sP','#e0b0ff','#9a4de0')+L.lin('sG','#a8f0b0','#35b24f')+L.lin('sS','#fff6a8','#ffc21a'));
+ var night=lv===0,ground=lv===0?'#3b2f7a':'#6bcf6a';
+ L.mk('g',{},svg,'<rect width="600" height="294" fill="url(#sky)"/>'+(night?'<g fill="#fff"><circle cx="60" cy="40" r="2.5"/><circle cx="140" cy="90" r="2"/><circle cx="520" cy="50" r="3"/><circle cx="470" cy="130" r="2"/><circle cx="90" cy="180" r="2"/><circle cx="560" cy="210" r="2"/></g>'+'<circle cx="100" cy="60" r="26" fill="#fff8d0"/>':'<circle cx="90" cy="52" r="30" fill="#fff6a8"/>'+L.cloud(480,60,.8))+'<path d="M0 270 Q150 250 300 268 T600 262 V294 H0Z" fill="'+ground+'"/><rect y="294" width="600" height="176" fill="#fff6e8"/><rect y="294" width="600" height="5" fill="#2a1f4d" opacity=".25"/>');
+ var total=b.s.length,got=0;L.pips(0,total);
+ L.say('Build the '+b.title+'! Drag a shape, or tap it and then tap its dotted spot.');
+ L.build(svg,{slots:b.s.map(function(s){return JSON.parse(JSON.stringify({k:s.k,x:s.x,y:s.y,w:s.w,h:s.h,name:s.name,say:s.say,ghost:s.ghost,art:s.art}));}),pieces:b.s.map(function(s){return {k:s.k,w:s.w,h:s.h,name:s.k,art:s.art};}),shelfY:300,shelfH:86,
+  wrong:function(p,s){return 'That one is a '+p.k+'. This spot needs a '+s.k+'. Try another!';},
+  onPlace:function(){got++;L.pips(got,total);},
+  onDone:function(){if(my!==G)return;var g=svg.querySelector('.lg-bob');L.win('You built a whole '+b.title+' from shapes.');}});
+}
+L.init({slug:'shapes-for-kids',rounds:5,levels:['Rocket','House','Castle'],start:start});
 })();
+
 </script>
 <script src="/phoenix.js"></script>
 </body>
