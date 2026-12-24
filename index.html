@@ -815,7 +815,12 @@ body.calm .vr-art *,body.calm .vr-btn::after{animation:none!important}
 .gu-faq summary::after{content:"+";font-size:26px;line-height:1;color:#8b3dff;flex:none}
 .gu-faq details[open] summary::after{content:"\2212"}
 .gu-faq details p{margin:0;padding:0 16px 16px;font-size:17px;line-height:1.55;font-weight:700}
+.t-pink{background:#d92b7c}.btn.pink{background:#d92b7c}
 </style>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<script src="/install.js" defer></script>
+<style>#cabOverTitle{color:#fff}button.pgb.pink{background:#d92b7c}</style>
 </head>
 <body data-pw="home">
 <div class="fall" aria-hidden="true">
@@ -1092,7 +1097,7 @@ body.calm .vr-art *,body.calm .vr-btn::after{animation:none!important}
   <h2 class="outlined">The Fish Tank</h2>
   <p class="panel-lead">Every fish is carrying a secret sentence. Tap one to hear it. Then say it out loud.</p>
   <div class="tank" id="tankBox">
-    <svg viewBox="0 0 1000 560" id="tankSvg" role="img" aria-label="A fish tank with coral, a seahorse and fish carrying kind sentences"></svg>
+    <svg viewBox="0 0 1000 560" id="tankSvg" role="group" aria-label="A fish tank with coral, a seahorse and fish carrying kind sentences"></svg>
     <div class="tank-say" id="tankSay"></div>
   </div>
   <div class="tank-tools">
@@ -1241,7 +1246,7 @@ body.calm .vr-art *,body.calm .vr-btn::after{animation:none!important}
 <section class="band worlds-wrap" id="worlds">
   <h2 class="outlined">Pick a world</h2>
   <p class="panel-lead">Every door is a real room. Drag them around first if you want.</p>
-  <div class="castle-stage" id="castle3d" aria-label="A spinning 3D Sparkle Castle — drag to spin, tap to go inside"></div>
+  <div class="castle-stage" id="castle3d" role="group" aria-label="A spinning 3D Sparkle Castle — drag to spin, tap to go inside"></div>
   <style>.castle-stage{width:min(92vw,420px);margin:6px auto 18px;border-radius:26px;overflow:hidden;background:linear-gradient(180deg,#a3ecfa,#ffd6f2);border:6px solid var(--ink);box-shadow:0 10px 0 rgb(var(--ink-rgb)/.25);touch-action:pan-y}.castle-stage canvas{width:100%!important;height:auto!important}</style>
   <div class="worlds" id="worldGrid">
     <a class="toy world t-grape gloss" href="/phoenix-vr-world/"><span class="pic">🌈</span>Phoenix's World VR</a>
@@ -1307,6 +1312,7 @@ body.calm .vr-art *,body.calm .vr-btn::after{animation:none!important}
     <a class="toy btn small t-white" href="#top">Back to the top</a>
   </div>
   <span class="copy">phoenixsworld.com © 2026 · Built with love by Eye To Ad Media, Denver</span>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script>
 /* ═══════════════════════════════════════════════════════════════════

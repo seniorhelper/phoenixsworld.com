@@ -309,7 +309,7 @@ function toy(title,inner,wide){ var b=H('div',{'class':'toybox'+(wide?' wide':''
 
 /* ── 5. MEMORY MATCH — with level picker ── */
 (function(){
-  toy('🧠 Memory match','<svg id="memory" viewBox="0 0 400 300" role="img" aria-label="Flip cards to find matching pairs"></svg><div class="tools" id="memLv"></div><div class="tools"><button class="pgb pink" id="memNew" type="button">🔁 Shuffle again</button></div><p class="tip" id="memTip">Flip two cards. Find the pairs.</p>');
+  toy('🧠 Memory match','<svg id="memory" viewBox="0 0 400 300" role="group" aria-label="Flip cards to find matching pairs"></svg><div class="tools" id="memLv"></div><div class="tools"><button class="pgb pink" id="memNew" type="button">🔁 Shuffle again</button></div><p class="tip" id="memTip">Flip two cards. Find the pairs.</p>');
   var svg=$('memory'),FACES=['🐱','🦄','🌈','⭐','🍓','🚀','🐸','🌸','🦋','🍦','🐢','🎈'],pairs=6,cards=[],open=[],lock=false,found=0,flips=0;
   function deal(){ clear(svg); cards=[]; open=[]; found=0; lock=false; flips=0;
     E('rect',{width:400,height:300,fill:'#f4ecff',rx:18},svg);
@@ -335,7 +335,7 @@ function toy(title,inner,wide){ var b=H('div',{'class':'toybox'+(wide?' wide':''
 
 /* ── 6. BALLOON POP COUNTING ── */
 (function(){
-  toy('🎈 Balloon pop counting','<svg id="balloon" viewBox="0 0 400 300" role="img" aria-label="Pop the balloons and count"></svg><div class="tools"><button class="pgb cy" id="balNew" type="button">🎈 More balloons</button></div><p class="tip" id="balTip">Pop them one at a time and count down with me.</p>');
+  toy('🎈 Balloon pop counting','<svg id="balloon" viewBox="0 0 400 300" role="group" aria-label="Pop the balloons and count"></svg><div class="tools"><button class="pgb cy" id="balNew" type="button">🎈 More balloons</button></div><p class="tip" id="balTip">Pop them one at a time and count down with me.</p>');
   var svg=$('balloon'),BC=BOW,left=0,total=0,countT;
   function build(){ clear(svg); E('rect',{width:400,height:300,fill:'#e8f6ff',rx:18},svg); E('path',{d:'M0 248 q100 -18 200 0 t200 -6 V300 H0z',fill:'#b6e8c2'},svg);
     countT=E('text',{x:200,y:36,'text-anchor':'middle','font-family':'Fredoka,sans-serif','font-size':26,'font-weight':700,fill:'#201540'},svg);
@@ -416,7 +416,7 @@ function dragify(svg,vw,vh,node,set,onDrop,guard){ var on=false;
 
 /* ── 9. CONNECT THE DOTS ── */
 (function(){
-  toy('🔗 Connect the dots','<svg id="dots" viewBox="0 0 400 300" role="img" aria-label="Tap the numbered dots in order"></svg><div class="tools"><button class="pgb pink" id="dotsNew" type="button">🔁 New picture</button></div><p class="tip" id="dotsTip">Tap number 1, then 2, then 3…</p>');
+  toy('🔗 Connect the dots','<svg id="dots" viewBox="0 0 400 300" role="group" aria-label="Tap the numbered dots in order"></svg><div class="tools"><button class="pgb pink" id="dotsNew" type="button">🔁 New picture</button></div><p class="tip" id="dotsTip">Tap number 1, then 2, then 3…</p>');
   var svg=$('dots'),PICS=[{n:'a star',c:'#ffc53d',p:[[200,40],[222,108],[294,108],[236,150],[258,218],[200,176],[142,218],[164,150],[106,108],[178,108]]},
     {n:'a house',c:'#ff8ad1',p:[[200,46],[300,120],[300,244],[236,244],[236,190],[164,190],[164,244],[100,244],[100,120]]},
     {n:'a boat',c:'#17c7e8',p:[[196,40],[196,180],[286,180],[196,46],[110,180],[76,200],[324,200],[300,246],[100,246]]},

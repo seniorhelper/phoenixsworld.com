@@ -98,16 +98,21 @@ h1,h2,h3{font-family:"Fredoka",sans-serif;font-weight:700;margin:0}
 /* footer */
 .foot{background:var(--cloud);text-align:center;padding:30px 16px 40px}.foot img{width:min(50vw,260px)}.foot p{margin:8px 0}
 @media(prefers-reduced-motion:reduce){.top-rainbow,.word.flip,.rose .needle{animation:none!important;transition:none!important}}
+.t-pink{background:#d92b7c}.btn.pink{background:#d92b7c}
 </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-592Q0DZ5X9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-592Q0DZ5X9');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/manifest.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body data-pw="page">
 <header class="top"><div class="top-in"><a class="logo-link" href="/" aria-label="Phoenix's World — home"><img src="/images/phoenixs-world-logo.jpg" width="800" height="291" alt="Phoenix's World — a white kitten in a gold crown riding a rainbow"></a></div><div class="top-rainbow"></div></header>
 <nav class="bookmarks" aria-label="Jump to">
-  <a class="bm" href="/"><i>🏠</i>Home</a><a class="bm" href="/phoenix-vr-world/" style="background:#d8ccff"><i>🌈</i>VR World</a><a class="bm" href="#island" style="background:#a3ecfa"><i>🏝️</i>Island</a><a class="bm" href="#compass" style="background:#ffd1e6"><i>🧭</i>Compass</a><a class="bm" href="#words" style="background:#d8ccff"><i>🦜</i>Pirate words</a><a class="bm" href="#map" style="background:#fff"><i>🗺️</i>Map</a><a class="bm" href="/#garden" style="background:#d4ffe9"><i>🌳</i>Garden</a><a class="bm" href="/space-adventure/" style="background:#c9d4ff"><i>🚀</i>Space</a><a class="bm" href="/day-at-water-park/" style="background:#bff3ff"><i>💦</i>Water Park</a><a class="bm" href="/phoenix-goes-to-zoo/" style="background:#d4ffe9"><i>🦁</i>Zoo</a><a class="bm" href="/#worlds" style="background:#ffd6a8"><i>🚪</i>Worlds</a>
+  <a class="bm" href="/"><i>🏠</i>Home</a><a class="bm" href="/phoenix-vr-world/" style="background:#d8ccff"><i>🌈</i>VR World</a><a class="bm" href="#island" style="background:#a3ecfa"><i>🏝️</i>Island</a><a class="bm" href="#compass" style="background:#ffd1e6"><i>🧭</i>Compass</a><a class="bm" href="#words" style="background:#d8ccff"><i>🦜</i>Pirate words</a><a class="bm" href="#map" style="background:#fff"><i>🗺️</i>Map</a><a class="bm" href="/#worlds" style="background:#d4ffe9"><i>🌳</i>Garden</a><a class="bm" href="/space-adventure/" style="background:#c9d4ff"><i>🚀</i>Space</a><a class="bm" href="/day-at-water-park/" style="background:#bff3ff"><i>💦</i>Water Park</a><a class="bm" href="/phoenix-goes-to-zoo/" style="background:#d4ffe9"><i>🦁</i>Zoo</a><a class="bm" href="/#worlds" style="background:#ffd6a8"><i>🚪</i>Worlds</a>
 </nav>
 
 <section class="hero"><h1 class="outlined">Phoenix’s Pirate Island</h1><p>Captain Phoenix Sparkles and her crew have a problem: Pip the parrot tore the treasure map into three pieces. Spin the world, sail the Sparkle Queen, find the pieces, dig up the treasure.</p></section>
@@ -170,7 +175,8 @@ h1,h2,h3{font-family:"Fredoka",sans-serif;font-weight:700;margin:0}
   <div class="card" style="max-width:720px;margin:18px auto 0;text-align:center"><p style="font-size:clamp(18px,3vw,24px);margin:0">Pirates think treasure is gold. Princess Phoenix knows better. Real treasure is a friend who likes you exactly as you are, a family that keeps you safe, and a brave heart that tries again. Say it with me:</p><div class="row"><button class="btn pink huge" type="button" id="sayBrave">💪 “I am brave like a captain.”</button><button class="btn mint huge" type="button" id="sayKind">💖 “I share my treasure.”</button></div></div>
 </section>
 
-<footer class="foot"><img src="/images/phoenixs-world-logo.jpg" width="800" height="291" alt="Phoenix's World" loading="lazy"><p>Made by a dad and his daughter. 👑</p><p>No ads. No sign-ups. Free to play.</p><a class="btn white" href="/">🏠 Back to Phoenix’s World</a></footer>
+<footer class="foot"><img src="/images/phoenixs-world-logo.jpg" width="800" height="291" alt="Phoenix's World" loading="lazy"><p>Made by a dad and his daughter. 👑</p><p>No ads. No sign-ups. Free to play.</p><a class="btn white" href="/">🏠 Back to Phoenix’s World</a><div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
+</footer>
 
 <script>
 /* ── shared bits so phoenix.js and the page share one sound + speech system ── */

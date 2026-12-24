@@ -281,11 +281,16 @@ label.btn{cursor:pointer}
 #zoom{bottom:calc(var(--dashH,230px) + 12px)}#downChip{position:static}}
 @media(max-width:760px){#pad,#joy{bottom:calc(var(--dashH,200px) + 8px)}#zoom{bottom:calc(var(--dashH,200px) + 8px)}#dash .dg.fly{gap:6px}.gauge{width:54px;height:46px}.gauge .lbl{font-size:8px}#throttle{height:60px}.tbox{font-size:8px}.readout{width:86px;min-width:86px;max-width:86px;font-size:10px;padding:4px 6px}.readout small{font-size:7px}.lightbar{width:86px;min-width:86px}.lightbar span{font-size:7px}.lightbar b{font-size:9px}#dash .btn{font-size:10px;padding:8px 9px}#dtabs button{font-size:10px;padding:6px 8px}.dg.sw .switches{gap:3px 8px}.sw{font-size:8px}#where{top:104px}}
 #crew{flex-wrap:wrap;max-width:64vw;justify-content:center}
+.t-pink{background:#d92b7c}.btn.pink{background:#d92b7c}
 </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-592Q0DZ5X9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-592Q0DZ5X9');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/manifest.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <section id="world" aria-label="Phoenix's Space Adventure">
@@ -311,7 +316,7 @@ label.btn{cursor:pointer}
   <div id="toast"></div><div class="chip" id="aimChip"></div><div id="joy" hidden><div id="joyKnob"></div></div>
 </div>
 <div class="panel" id="panel"><button class="x" type="button" id="panelX">✕</button><h3 id="pTitle"></h3><div id="pBody"></div><div class="row" id="pActs"></div></div>
-<div class="panel" id="say"><button class="x" type="button" id="sayX">✕</button><h3 id="sayTitle"></h3><p>Type what they say, or tap a quick one.</p><input id="sayIn" type="text" maxlength="80" placeholder="Say something…" autocomplete="off"><div class="row" id="sayQuick"></div><div class="row"><button class="btn" id="sayGo" type="button">💬 SAY IT</button><button class="btn" id="sayWave" type="button">👋 WAVE</button></div></div>
+<div class="panel" id="say"><button class="x" type="button" id="sayX">✕</button><h3 id="sayTitle"></h3><p>Type what they say, or tap a quick one.</p><input id="sayIn" aria-label="Type what they say" type="text" maxlength="80" placeholder="Say something…" autocomplete="off"><div class="row" id="sayQuick"></div><div class="row"><button class="btn" id="sayGo" type="button">💬 SAY IT</button><button class="btn" id="sayWave" type="button">👋 WAVE</button></div></div>
 </section>
 <div id="chute"><div class="rig"><svg viewBox="0 0 520 620" aria-hidden="true"><defs><linearGradient id="chS" x1="0" x2="1"><stop offset="0" stop-color="#ff6ad5"/><stop offset="1" stop-color="#ffd84d"/></linearGradient></defs><path d="M20 230 A240 240 0 0 1 500 230 L260 250 Z" fill="url(#chS)" stroke="#201540" stroke-width="8" stroke-linejoin="round"/><path d="M20 230 Q60 160 100 230 Q140 160 180 230 Q220 160 260 230 Q300 160 340 230 Q380 160 420 230 Q460 160 500 230" fill="none" stroke="#201540" stroke-width="7"/><g stroke="#ffffff" stroke-width="5" opacity=".9"><line x1="60" y1="235" x2="230" y2="470"/><line x1="160" y1="235" x2="245" y2="470"/><line x1="260" y1="240" x2="260" y2="470"/><line x1="360" y1="235" x2="275" y2="470"/><line x1="460" y1="235" x2="290" y2="470"/></g><rect x="200" y="460" width="120" height="80" rx="18" fill="#17c7e8" stroke="#201540" stroke-width="7"/><text x="260" y="512" text-anchor="middle" font-size="46" id="chuteCrew">👑🐱🦄🪱</text><text x="260" y="600" text-anchor="middle" font-family="Orbitron" font-weight="800" font-size="34" fill="#fff" stroke="#201540" stroke-width="6" paint-order="stroke">WHEEEEE!</text></svg></div></div>
 
@@ -404,7 +409,7 @@ label.btn{cursor:pointer}
   <div class="btray" id="traySt" hidden></div>
   <div class="btray" id="traySk" hidden></div>
   <div class="btray" id="trayFr" hidden></div>
-  <div class="btray" id="trayTx" hidden><input id="bCap" type="text" maxlength="40" placeholder="Type a caption…"><button class="btn small" id="bCapAdd" type="button">➕ ADD</button></div>
+  <div class="btray" id="trayTx" hidden><input id="bCap" aria-label="Photo caption" type="text" maxlength="40" placeholder="Type a caption…"><button class="btn small" id="bCapAdd" type="button">➕ ADD</button></div>
   <div class="bstage"><canvas id="bC" width="1280" height="960"></canvas><video id="bV" autoplay playsinline muted hidden></video></div>
   <div class="toolbar bsel"><span class="stat" id="bSelT">Tap a sticker to select it</span><button class="btn small" id="bBig" type="button">＋</button><button class="btn small" id="bSmall" type="button">－</button><button class="btn small" id="bRot" type="button">↻</button><button class="btn small" id="bFlip" type="button">⇋</button><button class="btn small" id="bFront" type="button">⬆️ FRONT</button><button class="btn small red" id="bDel" type="button">🗑️</button><button class="btn small" id="bClear" type="button">🧹 CLEAR ALL</button></div>
   <div class="toolbar"><button class="btn big gold" id="bSave" type="button">⬇️ DOWNLOAD PICTURE</button><span class="stat" id="bMsg"></span></div>
@@ -433,7 +438,8 @@ label.btn{cursor:pointer}
  <p class="parent">Grown-ups: these links leave Phoenix's World. They are official NASA sites with no ads. Everything on this page stays free, with no sign-ups.</p>
 </section>
 
-<footer>Phoenix's World is a free daddy-daughter project. No ads, no sign-ups, free to play. <a href="/">Back home</a></footer>
+<footer>Phoenix's World is a free daddy-daughter project. No ads, no sign-ups, free to play. <a href="/">Back home</a><div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
+</footer>
 </main>
 <div id="guide"><div class="say" id="guideSay">Hi! Follow the yellow path.</div><div class="face" aria-hidden="true"></div></div>
 

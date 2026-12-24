@@ -88,3 +88,5 @@ noscript .lg-sec{margin-top:10px}
 
 /* keep the "bring Phoenix back" balloon out of the game on phones */
 @media(max-width:700px){#pxTag{top:auto!important;bottom:6px!important;transform:scale(.72)!important;transform-origin:100% 100%!important;animation:none!important}}
+
+.lg-lvb[aria-pressed=true],.lg-btn.go{background:var(--a);background:color-mix(in srgb,var(--a) 68%,#000)}

@@ -1,1 +1,32 @@
-{"name":"Phoenix's World","short_name":"Phoenix's World","description":"Free learning games, 3D worlds and a magical VR world for kids ages 2 to 9.","display":"standalone","orientation":"any","start_url":"/?source=pwa","id":"/?source=pwa","scope":"/","background_color":"#FFF6FB","theme_color":"#FF4D9D","icons":[{"src":"/images/favicon.png","type":"image/png","sizes":"192x192","purpose":"any"},{"src":"/images/icon-512.png","type":"image/png","sizes":"512x512","purpose":"any"},{"src":"/images/icon-512.png","type":"image/png","sizes":"512x512","purpose":"maskable"}]}
+{
+  "name": "Phoenix's World",
+  "short_name": "Phoenix's World",
+  "description": "Free learning games, 3D worlds and a magical VR world for kids ages 2 to 9.",
+  "display": "standalone",
+  "orientation": "any",
+  "start_url": "/?source=pwa",
+  "id": "/?source=pwa",
+  "scope": "/",
+  "background_color": "#FFF6FB",
+  "theme_color": "#FF4D9D",
+  "icons": [
+    {
+      "src": "/images/favicon.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}

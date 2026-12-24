@@ -78,11 +78,16 @@
 #toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);max-width:min(80vw,420px);padding:8px 14px;border:4px solid var(--ink);border-radius:14px;background:#fff;font:800 13px/1.3 "Nunito";box-shadow:0 4px 0 rgb(0 0 0/.35);opacity:0;transition:opacity .3s;z-index:7;pointer-events:none;text-align:center}#toast.on{opacity:1}
 .heart{position:fixed;font-size:24px;line-height:1;pointer-events:none;animation:heartup 1.5s ease-out forwards;z-index:2200}@keyframes heartup{from{transform:translate(0,0) scale(.5);opacity:1}to{transform:translate(var(--dx),-140px) scale(1.2);opacity:0}}
 @media(max-width:640px){#campers .av{width:44px;height:44px;font-size:20px}#pad{grid-template-columns:repeat(3,46px);grid-template-rows:repeat(3,46px)}#pad button{width:46px;height:46px;font-size:19px}#zoom{bottom:96px}#zoom .btn{width:40px;height:40px;font-size:18px}.btn{font-size:13px;padding:8px 11px}#quest{display:none!important}#clock{top:64px}}
+.t-pink{background:#d92b7c}.btn.pink{background:#d92b7c}
 </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-592Q0DZ5X9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-592Q0DZ5X9');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/manifest.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">Phoenix Goes Camping: a 3D camping world for kids</h1>
@@ -102,7 +107,7 @@
   <div id="toast"></div>
 </div>
 <div class="panel" id="panel"><button class="x" type="button" id="panelX">✕</button><h3 id="pTitle"></h3><div id="pBody"></div><div class="row" id="pActs"></div></div>
-<div class="panel" id="say"><button class="x" type="button" id="sayX">✕</button><h3 id="sayTitle"></h3><p>Type what they say, or tap a quick one.</p><input id="sayIn" type="text" maxlength="80" placeholder="Say something…" autocomplete="off"><div class="row" id="sayQuick"></div><div class="row"><button class="btn pink" id="sayGo" type="button">💬 Say it</button><button class="btn white" id="sayWave" type="button">👋 Wave</button><button class="btn mint" id="sayFollow" type="button">🐾 Follow me / Stay</button></div></div>
+<div class="panel" id="say"><button class="x" type="button" id="sayX">✕</button><h3 id="sayTitle"></h3><p>Type what they say, or tap a quick one.</p><input id="sayIn" aria-label="Type what they say" type="text" maxlength="80" placeholder="Say something…" autocomplete="off"><div class="row" id="sayQuick"></div><div class="row"><button class="btn pink" id="sayGo" type="button">💬 Say it</button><button class="btn white" id="sayWave" type="button">👋 Wave</button><button class="btn mint" id="sayFollow" type="button">🐾 Follow me / Stay</button></div></div>
 
 <script>
 (function(){ var D=document, SND={on:true}; var AC=null; function ac(){ if(!AC){ try{ AC=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } return AC; }
@@ -402,5 +407,6 @@ window.campDbg=()=>({cam:camera.position.toArray().map(v=>+v.toFixed(1)),me:me()
 window.campPick=(sx,sy)=>{ const r=new THREE.Raycaster(); r.setFromCamera(new THREE.Vector2(sx/innerWidth*2-1,-(sy/innerHeight)*2+1),camera); const hs=r.intersectObjects(scene.children,true); return hs.slice(0,3).map(h=>({type:h.object.type,geo:h.object.geometry&&h.object.geometry.type,col:h.object.material&&h.object.material.color&&'#'+h.object.material.color.getHexString(),d:+h.distance.toFixed(1),kind:h.object.userData.kind||(h.object.parent&&h.object.parent.userData.kind),pos:h.object.getWorldPosition(new THREE.Vector3()).toArray().map(v=>+v.toFixed(0))})); };
 window.campGo=(x,z)=>{ me().userData.goal=null; me().position.set(x,0,z); }; window.campHour=h=>{ hour=h; }; window.campWeather=setWeather; window.campSay=(i,t)=>bubble(i,t); window.campWood=()=>{ camp.wood={tinder:3,kindling:6,logs:3}; }; window.campFish=()=>fishing; window.campHook=()=>{ fishing.state='wait'; fishing.timer=0; }; window.campFire=lightFire; window.campSmores=smores; window.campQuest=quest; window.campConst=(i)=>tapConst(constObjs[i]);
 </script>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </body>
 </html>
